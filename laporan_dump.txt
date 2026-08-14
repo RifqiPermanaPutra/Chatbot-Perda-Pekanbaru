@@ -1,0 +1,124 @@
+=== TOTAL PARAGRAPHS: 151 ===
+[0] (Normal) PROPOSAL
+[1] (Normal) PENGEMBANGAN CHATBOT LAYANAN INFORMASI PERATURAN DAERAH KOTA PEKANBARU BERBASIS WEB MENGGUNAKAN PENDEKATAN  RETRIEVAL AUGMENTED GENERATION (RAG) DAN EVALUASI RAGAS
+[3] (Normal) DISUSUN OLEH :
+[4] (List Paragraph) Ahmad Rido					(233510100)
+[5] (List Paragraph) Aldi Pramana					(233510393)
+[6] (List Paragraph) Muhammad Rafi Ansori	 		(233510586)
+[7] (List Paragraph) Muhammad Farhan Jayandra		(233510171)
+[8] (List Paragraph) Rifqi Permana Putra		      		(233510309)
+[10] (Normal) PROGRAM STUDI TEKNIK INFORMATIKA
+[11] (Normal) FAKULTAS TEKNIK
+[12] (Normal) UNVERSITAS ISLAM RIAU
+[13] (Normal) 2026
+[23] (Heading 1) BAB 1
+[24] (Heading 1) PENDAHULUAN
+[25] (Heading 2) 1.1 Latar Belakang
+[26] (Normal) Peraturan Daerah (Perda) merupakan instrumen hukum yang krusial dalam penyelenggaraan pemerintahan di Kota Pekanbaru. Saat ini, akses dokumen melalui portal resmi seperti JDIH BPK RI masih bertumpu pada pencarian leksikal berbasis filter metadata. Sistem ini mengharuskan pengguna mengetahui parameter eksak dan hanya memberikan hasil berupa dokumen PDF utuh. Akibatnya, masyarakat yang membutuhkan jawaban spesifik dengan bahasa sehari-hari tetap harus mengunduh dan menelusuri isi dokumen yang panjang secara manual. Hal ini membuat proses pencarian informasi hukum menjadi lambat dan kurang efisien.Pemanfaatan Large Language Model (LLM) menawarkan interaksi berbasis bahasa alami, namun rentan menghasilkan informasi yang berhalusinasi, terutama pada ranah hukum (Lewis et al., 2020). Arsitektur Retrieval-Augmented Generation (RAG) konvensional yang mengandalkan Vector Database juga memiliki celah; pencarian semantiknya sering kehilangan konteks global dari teks hukum yang hierarkis. Untuk mengatasinya, riset terbaru mengusulkan integrasi Knowledge Graph (Neo4j) ke dalam RAG, atau GraphRAG (Edge et al., 2024). Dengan memetakan data secara ontologis (Tema → Topik → Subtopik → Dokumen Perda), sistem melakukan pemfilteran hierarki hukum secara deterministik sebelum melakukan pencarian semantik tingkat chunk. Skema hybrid retrieval ini dirancang untuk membatasi ruang pencarian LLM secara ketat, sehingga probabilitas halusinasi dapat ditekan dan integritas jawaban tetap terjaga.
+[27] (Normal) Pemanfaatan Large Language Model (LLM) menawarkan interaksi berbasis bahasa alami, namun rentan menghasilkan informasi yang berhalusinasi, terutama pada ranah hukum (Lewis et al., 2020). Arsitektur Retrieval-Augmented Generation (RAG) konvensional yang mengandalkan Vector Database juga memiliki celah; pencarian semantiknya sering kehilangan konteks global dari teks hukum yang hierarkis. Untuk mengatasinya, riset terbaru mengusulkan integrasi Knowledge Graph (Neo4j) ke dalam RAG, atau GraphRAG (Edge et al., 2024). Dengan memetakan data secara ontologis (Tema → Topik → Subtopik → Dokumen Perda), sistem melakukan pemfilteran hierarki hukum secara deterministik sebelum melakukan pencarian semantik tingkat chunk. Skema hybrid retrieval ini dirancang untuk membatasi ruang pencarian LLM secara ketat, sehingga probabilitas halusinasi dapat ditekan dan integritas jawaban tetap terjaga.
+[28] (Normal) Mengingat sifat respons LLM yang dinamis, evaluasi sistem tidak dapat menggunakan metrik klasifikasi tradisional. Kerangka Retrieval-Augmented Generation Assessment (RAGAS) diperlukan untuk mengevaluasi kualitas sistem secara otomatis berbasis LLM-as-a-judge pada metrik Context Precision, Context Recall, Faithfulness, dan Answer Relevancy (Es et al., 2023). Berdasarkan celah sistem yang ada dan urgensi akurasi AI, penelitian ini bertujuan merancang "Chatbot Layanan Informasi Peraturan Daerah Kota Pekanbaru Berbasis Web Menggunakan Pendekatan Retrieval-Augmented Generation (RAG) Terintegrasi Knowledge Graph (Neo4j) dan Evaluasi RAGAS".
+[29] (Heading 2) 1.2 Rumusan Masalah
+[30] (List Paragraph) Bagaimana merancang dan membangun sistem chatbot layanan informasi Peraturan Daerah Kota Pekanbaru berbasis web menggunakan arsitektur Retrieval-Augmented Generation (RAG) yang mengintegrasikan pencarian deterministik pada Knowledge Graph (Neo4j) dan pencarian semantik pada Vector Database?
+[31] (List Paragraph) Bagaimana memodelkan struktur hierarki dokumen Peraturan Daerah (Perda) ke dalam bentuk ontologi tematik (Tema, Topik, Subtopik, dan Dokumen) untuk diimplementasikan ke dalam Knowledge Graph?
+[32] (List Paragraph) Bagaimana tingkat performa dan keandalan jawaban yang dihasilkan oleh chatbot tersebut ketika diukur menggunakan framework evaluasi Retrieval-Augmented Generation Assessment (RAGAS) pada metrik Context Precision, Context Recall, Faithfulness, dan Answer Relevancy?
+[33] (Heading 2) 1.3 Tujuan
+[34] (Normal) Merancang dan membangun sistem chatbot layanan informasi Peraturan Daerah Kota Pekanbaru berbasis web menggunakan arsitektur Retrieval-Augmented Generation (RAG) yang mengintegrasikan pemfilteran pada Knowledge Graph (Neo4j) dan pencarian semantik pada Vector Database.
+[35] (Normal) Memodelkan struktur hierarki teks dokumen Peraturan Daerah (Perda) ke dalam bentuk ontologi tematik (Tema, Topik, Subtopik, dan Dokumen) agar dapat diimplementasikan dan dibaca secara komputasional oleh Knowledge Graph.
+[36] (Normal) Mengevaluasi performa dan keandalan sistem chatbot dalam menjawab pertanyaan pengguna menggunakan framework Retrieval-Augmented Generation Assessment (RAGAS) berdasarkan metrik Context Precision, Context Recall, Faithfulness, dan Answer Relevancy.
+[54] (Heading 1) BAB II
+[55] (Heading 1) LANDASAN TEORI
+[56] (Heading 2) 2.1 Konsep Dasar Large Language Models (LLM)
+[57] (Normal) Large Language Models (LLM) adalah sistem kecerdasan buatan berbasis jaringan saraf dalam (deep learning) yang dilatih menggunakan sekumpulan data teks dalam jumlah yang sangat besar. Model bahasa dengan jumlah parameter hingga ratusan miliar ini dapat menunjukkan kemampuan penalaran dan pemahaman konteks (in-context learning) yang jauh lebih baik dibandingkan model bahasa tradisional (Zhao et al., 2023).
+[58] (Normal) Pengembangan LLM modern saat ini didasarkan pada arsitektur Transformer, yang pertama kali memperkenalkan mekanisme self-attention (Vaswani et al., 2017). Mekanisme ini menjadi terobosan penting karena membuat sistem dapat menghitung nilai hubungan antarkata di dalam satu kalimat secara bersamaan. Dengan demikian, sistem tidak lagi harus memproses teks secara berurutan dari kiri ke kanan.
+[59] (Normal) Pada proses komputasinya, LLM bekerja dengan cara mengubah teks yang di input menjadi angka (token), prosesnya melewati berbagai lapisan perhitungan matematis, lalu menebak kata apa yang memiliki peluang paling besar untuk muncul selanjutnya (next-token prediction). Walaupun Sangat unggul dalam menyusun kalimat yang natural, LLM memiliki kelemahan utama yang disebut hallucination atau halusinasi (Zhao et al., 2023). Dalam kondisi ini, model bisa saja menghasilkan jawaban yang secara tata bahasa terlihat sangat meyakinkan, padahal informasi di dalamnya salah atau tidak sesuai fakta. Hal inilah yang menjadi rintangan terbesar jika LLM digunakan langsung pada bidang hukum.
+[60] (Normal) 2.2 Validitas Konseptual Retrieval-Augmented Generation (RAG) pada Domain Hukum
+[61] (Normal) Filtering Pada bidang hukum seperti Peraturan Daerah (Perda), tingkat akurasi informasi dan ketepatan dalam memahami isi pasal menjadi syarat yang sangat mutlak. Kesalahan kecil dalam mengambil informasi dapat berdampak fatal terhadap kepatuhan dan kepastian hukum. Berdasarkan penelitian dari Lewis et al. (2020), penggunaan LLM secara mandiri (parametric knowledge) sangat rentan mengalami salah informasi dan halusinasi karena data yang tertanam di dalamnya bersifat statis.
+[62] (Normal) Untuk mengatasi kelemahan tersebut, pendekatan Retrieval-Augmented Generation (RAG) diterapkan sebagai arsitektur pengetahuan tambahan (non-parametric knowledge). RAG bekerja dengan cara memasukkan dokumen referensi eksternal yang valid ke dalam jendela instruksi (prompt window) LLM sebelum proses pembuatan jawaban berjalan. Melalui metode ini, kebenaran informasi sistem tidak lagi hanya mengandalkan memori internal dari model AI, melainkan dikontrol secara ketat oleh dokumen pendukung yang relevan dan berhasil ditemukan oleh sistem (retrieved context).
+[63] (Heading 2) 2.3 Dokumen Peraturan Daerah (Perda) Kota Pekanbaru sebagai Korpus Data
+[64] (Normal) Data utama yang digunakan dalam penelitian ini adalah dokumen resmi Peraturan Daerah (Perda) Kota Pekanbaru yang diperoleh melalui portal resmi Database Peraturan BPK RI. Dokumen hukum memiliki ciri khas tersendiri, yaitu susunan kalimat yang kaku serta struktur penulisan bertingkat yang sangat ketat, mulai dari Bab, Bagian, Paragraf, Pasal, hingga Ayat.
+[65] (Normal) Sistem pencarian biasa yang ada pada portal tersebut saat ini mengharuskan pengguna untuk memasukkan kata kunci pencarian yang benar-benar pas, dan sistem hanya memberikan hasil akhir berupa file PDF dokumen secara utuh. Oleh karena itu, dalam penelitian ini, file PDF tersebut akan diambil teksnya dan dipisahkan berdasarkan bagian-bagian strukturnya. Proses ini bertujuan untuk membentuk data teks baru yang siap dimasukkan ke dalam sistem penyimpanan basis data lokal.
+[66] (Normal) 2.4 Pemotongan Dokumen Berbasis Struktur (Structural Chunking)
+[67] (Normal) Berbeda Dalam sistem Retrieval-Augmented Generation (RAG), dokumen yang ukurannya terlalu besar perlu dipotong menjadi bagian yang lebih kecil (chunking). Proses ini penting agar teks dapat disesuaikan dengan batasan jumlah kata atau token yang mampu diproses oleh LLM. Pada dokumen teks biasa, pemotongan umumnya dilakukan hanya berdasarkan jumlah karakter tertentu (character-based chunking). Namun, untuk dokumen hukum, cara tersebut kurang cocok karena berisiko memotong kalimat di tengah jalan dan merusak arti penting dari suatu pasal atau ayat.
+[69] (Normal) Oleh karena itu, penelitian ini menggunakan metode Structural Chunking. Metode ini merupakan teknik pemotongan teks yang mengikuti struktur atau susunan asli dari dokumen hukum di Indonesia. Teks tidak dipotong secara acak, melainkan dipisahkan menjadi blok informasi utuh yang jelas, yaitu Judul, Konsiderans (Menimbang dan Mengingat), Diktum (Menetapkan), Batang Tubuh (yang dibagi lagi menjadi Bab, Pasal, dan Ayat), serta bagian Penjelasan. Dengan cara ini, proses pencarian pada Vector Database dapat menghasilkan potongan informasi yang tepat dan tetap mempertahankan arti hukum yang sebenarnya tanpa ada konteks yang terputus.
+2.5 Komponen Arsitektur GraphRAG (Hybrid Retrieval)
+[70] (Normal) Untuk mengatasi kelemahan RAG biasa yang sering kehilangan pemahaman teks secara keseluruhan akibat pemotongan dokumen, penelitian terbaru dari Edge et al. (2024) mengusulkan arsitektur GraphRAG. Sistem ini menggunakan metode pencarian gabungan (hybrid retrieval) yang terdiri dari dua komponen utama:
+[71] (Heading 2) 2.5.1 Vector Database dan Embedding Model
+[72] (Normal) Vector Database bertugas untuk melakukan pencarian makna (semantik) pada setiap potongan teks. Teks dokumen Perda diubah terlebih dahulu menjadi deretan angka (vector) menggunakan Embedding Model. Pencarian kemudian dilakukan dengan menghitung tingkat kemiripan makna antara pertanyaan pengguna dan data di dalam database menggunakan rumus matematika cosine similarity:
+[74] (Normal) Cara ini membuat sistem tetap bisa menemukan potongan dokumen yang tepat meskipun pengguna bertanya menggunakan bahasa sehari-hari atau menggunakan kata sinonim yang tidak sama persis dengan teks asli undang-undang.
+[75] (Heading 2) 2.5.2 Knowledge Graph dan Neo4j
+[76] (Normal) Knowledge Graph berfungsi sebagai penyaring awal untuk memastikan pencarian berada pada jalur hukum yang benar. Dengan menggunakan database berbasis grafik yaitu Neo4j, data Perda disusun menjadi titik (node) dan garis penghubung (relationship) yang membentuk alur: Tema → Topik → Subtopik → Dokumen Perda.
+[77] (Normal) Sebelum sistem melakukan pencarian makna di dalam Vector Database, Neo4j akan membatasi area pencarian terlebih dahulu menggunakan perintah Cypher Query. Hasilnya, LLM hanya akan membaca teks dari kategori hukum yang benar-benar relevan, sehingga terhindar dari risiko membaca atau memberikan jawaban dari dokumen peraturan yang salah.
+[78] (Heading 2) 2.6 Metrik Evaluasi Framework RAGAS
+[79] (Normal) Karena sifat jawaban dari LLM yang selalu berubah-ubah (dinamis), pengujian akurasi sistem tidak bisa lagi menggunakan cara lama yang hanya mencocokkan kata kunci secara persis (seperti F1-Score atau Accuracy). Sebagai gantinya, penelitian ini menggunakan kerangka kerja RAGAS (Retrieval-Augmented Generation Assessment). RAGAS menggunakan pendekatan di mana LLM bertindak sebagai penilai (LLM-as-a-judge) untuk mengukur kualitas sistem secara otomatis (Es et al., 2023). Terdapat empat metrik utama yang digunakan:
+[80] (Heading 2) 2.6.1 Faithfulness (Kesesuaian Fakta)
+[81] (Normal) Metrik ini mengukur apakah informasi pada jawaban chatbot benar-benar berasal dari dokumen referensi yang ditarik oleh sistem. Jika nilainya tinggi, berarti chatbot tersebut aman dari halusinasi dan tidak mengarang jawaban hukum sendiri. Rumus perhitungannya adalah:
+[83] (Heading 2) 2.6.2 Answer Relevancy (Relevansi Jawaban)
+[84] (Normal) Metrik ini menilai seberapa nyambung jawaban chatbot dengan pertanyaan asli dari pengguna. Pengukuran ini bertujuan untuk memastikan bahwa sistem memberikan jawaban yang langsung ke sasaran, sesuai dengan topik, dan tidak bertele-tele.
+[88] (Normal) 2.6.3 Context Precision dan Context Recall
+[89] (List Paragraph) Context Precision: Mengukur seberapa baik efisiensi sistem pencarian (retriever) dalam menyusun hasil. Sistem dinilai bagus jika potongan dokumen Perda yang paling relevan berhasil diletakkan di urutan paling atas.
+[90] (List Paragraph) Context Recall: Mengukur kelengkapan informasi yang ditarik. Metrik ini memastikan bahwa sistem pencarian (retriever) berhasil mengumpulkan semua informasi hukum yang dibutuhkan agar LLM bisa menjawab pertanyaan pengguna secara utuh dan komprehensif.
+[91] (Heading 2) 2.7 Penelitian Terdahulu
+[92] (Normal) Untuk memetakan posisi akademik riset ini serta mempertegas letak celah penelitian (research gap) yang akan diselesaikan, berikut disajikan tabel komparasi literatur terdahulu:
+[96] (Heading 1) BAB III
+[97] (Heading 1) METODE PENELITIAN
+[98] (Heading 2) 3.1 Tempat dan Waktu Penelitian
+[99] (Normal) Penelitian ini dilaksanakan di lingkungan Program Studi Teknik Informatika, Fakultas Teknik, Universitas Islam Riau, Pekanbaru. Rangkaian kegiatan penelitian—yang meliputi pengumpulan korpus dokumen Peraturan Daerah, pra-pemrosesan teks (structural chunking), perancangan arsitektur sistem, hingga tahap evaluasi akhir menggunakan framework RAGAS—dilaksanakan selama kurun waktu satu bulan, yang difokuskan secara intensif hingga akhir bulan Juni 2026. Pengujian sistem dilakukan secara lokal (local environment) menggunakan perangkat komputasi pribadi milik peneliti.
+[100] (Heading 2) 3.2 Alat dan Bahan Penelitian
+[101] (Normal) Berikut adalah dokumen metodologi penelitian yang telah dirapikan dan diformat ulang agar lebih terstruktur, mudah dibaca, dan siap disalin ke dalam draf skripsi Anda.
+[102] (Normal) 1. Alat Penelitian (Spesifikasi Sistem)
+[103] (Normal) Alat penelitian terbagi menjadi dua kategori utama: perangkat keras (hardware) untuk menjalankan proses komputasi lokal dan perangkat lunak (software) yang mencakup pustaka, basis data, serta model kecerdasan buatan.
+[104] (Normal) A. Perangkat Keras (Hardware)
+[105] (Normal) Proses ekstraksi teks, pengelolaan database grafik, database vektor, dan antarmuka Streamlit berjalan secara lokal. Pemrosesan LLM diakses melalui cloud.
+[110] (Normal) B. Perangkat Lunak (Software)
+[112] (Normal) 2. Bahan Penelitian (Data Penelitian)
+[113] (Normal) Bahan penelitian adalah data primer yang akan diolah menjadi sumber pengetahuan utama bagi chatbot.
+[117] (Heading 2) 3.3  Tahapan Penelitian (Metodologi Penelitian)
+[118] (Normal) Penelitian ini diselenggarakan melalui 8 tahapan utama yang berjalan secara sistematis:
+[119] (Normal) 1. Pengumpulan Dokumen Perda/Perwa PDF
+[120] (Normal) Mengumpulkan 177 file dokumen hukum resmi Kota Pekanbaru dari portal JDIH Pekanbaru. Dokumen terdiri dari dokumen Peraturan Daerah (Perda) dan Peraturan Walikota (Perwa).
+[121] (Normal) 2. Ekstraksi Teks & Pra-proses Dokumen
+[122] (Normal) Membaca file PDF secara terprogram menggunakan pustaka pdfplumber (dengan cadangan PyPDF2). Teks dibersihkan dari noise seperti spasi ganda, baris kosong berlebih, header/footer berulang, dan nomor halaman agar data bersih sebelum diproses oleh LLM.
+[123] (Normal) 3. Klasifikasi Tematik & Pembuatan Taksonomi
+[124] (Normal) Melakukan klasifikasi dokumen secara otomatis menggunakan ekspresi reguler (regex) berdasarkan pola nama file ke dalam 11 Tema Utama (seperti Pajak, Retribusi, Lingkungan, dan Tata Ruang). Hasil klasifikasi disimpan sebagai berkas perda_metadata.json dan struktur taksonomi di taxonomy.json.
+[125] (Normal) 4a. Konstruksi Knowledge Graph (Neo4j)
+[126] (Normal) Membangun relasi taksonomi di database Neo4j. Skrip build_graph.py menjalankan query Cypher untuk membuat node (Tema, Topik, Subtopik, Perda) dan menghubungkannya melalui relasi spesifik. Database grafik ini berfungsi untuk menavigasi pertanyaan pengguna secara struktural.
+[127] (Normal) 4b. Chunking & Ingest Database Vektor (ChromaDB)
+[128] (Normal) Memecah dokumen teks panjang menjadi bagian-bagian kecil (chunk) berukuran 1000 karakter dengan overlap 200 karakter. Setiap chunk diberi metadata dokumen induknya, diubah menjadi representasi vektor menggunakan fungsi embedding (NVIDIA API / HuggingFace), dan disimpan ke dalam ChromaDB.
+[130] (Normal) 5. Implementasi Two-Stage Retrieval (Filter-Augmented Search)
+[131] (Normal) Stage 1 (Neo4j Retrieval): Mengekstrak kata kunci dari query pengguna untuk dicocokkan dengan node taksonomi di Neo4j. Tahap ini mengembalikan daftar ID Perda yang relevan.
+[132] (Normal) Stage 2 (ChromaDB Search): Melakukan pencarian kesamaan semantik di ChromaDB dengan menggunakan filter metadata, sehingga pencarian hanya berfokus pada chunk yang ID Perda-nya lolos di Stage 1.
+[133] (Normal) 6. Perancangan Sistem Generation LLM & Prompt
+[134] (Normal) Merancang prompt sistem yang ketat untuk memaksa model LLM (NVIDIA Nemotron-3-Super-120B-A12B) agar hanya menjawab berdasarkan konteks dokumen hukum yang berhasil ditarik, wajib menyertakan nomor & tahun perda, serta meminimalisasi risiko halusinasi.
+[135] (Normal) 7. Pengembangan Antarmuka Web Streamlit
+[136] (Normal) Membangun tampilan antarmuka visual berbasis web menggunakan Streamlit. Desain menggunakan tema warna khas Riau (Biru Tua dan Emas) dengan format chat modern. UI juga menyertakan visualisasi alur pencarian grafik dari Neo4j agar pengguna dapat melacak dasar hukum dari jawaban chatbot.
+[137] (Normal) 8. Evaluasi RAGAS & Analisis Ablation Study
+[138] (Normal) Menguji kinerja chatbot menggunakan framework RAGAS berdasarkan 4 metrik utama. Evaluasi ini juga mencakup Ablation Study (Studi Ablasi) untuk membandingkan performa sistem yang menggunakan Neo4j (Graph-RAG) dengan sistem yang tidak menggunakannya (Standard RAG), guna menguji hipotesis peningkatan relevansi jawaban dan presisi konteks.
+[144] (Normal) DAFTAR PUSTAKA
+[145] (Normal) Edge, D., Trinh, H., Cheng, X., Bradley, J., Chao, A., Mody, A., ... & Larson, J. (2024). From local to global: A graph RAG approach to query-focused summarization. arXiv preprint arXiv:2404.16130.
+[146] (Normal) Es, S., James, J., Espinosa-Anke, L., & Schockaert, S. (2023). Ragas: Automated evaluation of retrieval augmented generation. arXiv preprint arXiv:2309.15217.
+[147] (Normal) Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., ... & Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. Advances in Neural Information Processing Systems, 33, 9459-9474.
+[148] (Normal) Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30, 5998-6008.
+[149] (Normal) Zhao, W. X., Zhou, K., Li, J., Tang, T., Wang, X., Hou, Y., ... & Wen, J.-R. (2023). A survey of large language models. arXiv preprint arXiv:2303.18223.
+=== TOTAL TABLES: 4 ===
+--- table 0: 4 rows x 5 cols ---
+Peneliti
+& Tahun | Judul
+Penelitian | Metode & Dataset | Hasil
+Penelitian | Perbedaan / Research Gap
+Lewis et al. (2020) | Retrieval-Augmented Generation | Arsitektur RAG Standar, Datase | Memvalidasi bahwa integrasi do | Meneliti RAG dasar berbasis ve
+Es et al. (2023) | RAGAS: Automated Evaluation of | Framework RAGAS, Metrik LLM-as | Membuktikan efektivitas evalua | Hanya berfokus pada pengembang
+--- table 1: 6 rows x 4 cols ---
+Perangkat Keras | Spesifikasi Minimum | Spesifikasi Digunakan (Rekomen | Peran dalam Penelitian
+Prosesor (CPU) | Intel Core i5 / AMD Ryzen 5 (4 | Intel Core i7 / AMD Ryzen 7 (8 | Menangani parsing PDF, chunkin
+Memori (RAM) | 8 GB DDR4 | 16 GB DDR4/DDR5 atau lebih | Menyimpan cache database vekto
+--- table 2: 10 rows x 3 cols ---
+Perangkat Lunak | Versi / Jenis | Peran / Fungsi
+Sistem Operasi | Windows 10 / 11 (64-bit) | Lingkungan pengembangan utama 
+Bahasa Pemrograman | Python 3.10.6 | Bahasa pemrograman utama untuk
+--- table 3: 5 rows x 4 cols ---
+Komponen Bahan | Jumlah / Spesifikasi | Sumber Data | Deskripsi / Bentuk Fisik
+Dokumen Hukum | 177 file PDF | JDIH Kota Pekanbaru | Berisi Peraturan Daerah (Perda
+Taksonomi Tematik | 11 Tema utama, puluhan Topik | Hasil klasifikasi aturan penam | Struktur hierarki yang disimpa
+=== EMBEDDED IMAGES: 2 ===
+word/media/image1.png
+word/media/image2.png

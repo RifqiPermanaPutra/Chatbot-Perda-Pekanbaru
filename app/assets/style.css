@@ -1,0 +1,435 @@
+/* ============================================
+   Chatbot Perda Kota Pekanbaru - Custom CSS
+   Tema: Glassmorphism — Minimalist Modern
+   v8.0 - Frosted Glass + Aurora
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root {
+    --navy:         #1e3a5f;
+    --navy-dark:    #0f2236;
+    --navy-mid:     #2d5286;
+    --navy-light:   #eaf1fc;
+    --navy-border:  #c9dbf5;
+    --accent:       #3b7dd8;
+    --accent-2:     #6ea8ff;
+    --text-primary: #0f1e33;
+    --text-muted:   #5b6b82;
+    --border-glass: rgba(255, 255, 255, 0.55);
+
+    /* Glass surfaces */
+    --glass-bg:      rgba(255, 255, 255, 0.55);
+    --glass-bg-soft: rgba(255, 255, 255, 0.38);
+    --glass-blur:    blur(18px) saturate(160%);
+    --glass-shadow:  0 8px 32px rgba(30, 58, 95, 0.10);
+    --glass-shadow-lg: 0 12px 40px rgba(30, 58, 95, 0.16);
+    --radius:        18px;
+    --radius-sm:     12px;
+}
+
+/* ============================================================
+   BASE + AURORA BACKGROUND
+   ============================================================ */
+html, body, .stApp,
+[data-testid="stAppViewContainer"] {
+    font-family: 'Inter', sans-serif !important;
+    color: var(--text-primary) !important;
+}
+
+/* Aurora gradient background (glass tampak "menyaring" warna ini) */
+[data-testid="stAppViewContainer"] {
+    background-color: #eef3fc !important;
+    background-image:
+        radial-gradient(42rem 42rem at 8% -8%, rgba(110, 168, 255, 0.35), transparent 60%),
+        radial-gradient(38rem 38rem at 100% 0%, rgba(155, 130, 255, 0.28), transparent 55%),
+        radial-gradient(46rem 46rem at 50% 115%, rgba(59, 125, 216, 0.22), transparent 60%),
+        linear-gradient(160deg, #eef3fc 0%, #e7ecfb 45%, #eaf3ff 100%) !important;
+    background-attachment: fixed !important;
+}
+
+.main, .block-container,
+[data-testid="stMainBlockContainer"],
+[data-testid="stMain"],
+section.main {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.stApp p, .stApp li, .stApp label,
+.stApp h1, .stApp h2, .stApp h3, .stApp h4,
+.stApp small, .stApp strong, .stApp em, .stApp a,
+div[data-testid="stMarkdownContainer"] {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-primary);
+}
+
+/* ============================================================
+   SIDEBAR — Frosted glass panel
+   ============================================================ */
+[data-testid="stSidebar"] {
+    background: rgba(255, 255, 255, 0.45) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border-right: 1px solid var(--border-glass) !important;
+    box-shadow: 4px 0 30px rgba(30, 58, 95, 0.06) !important;
+}
+[data-testid="stSidebar"] > div { background: transparent !important; }
+
+/* Hide tooltip on resizer */
+[data-testid="stSidebarResizer"]    { pointer-events: none !important; }
+[data-testid="stTooltipContent"],
+.stTooltipIcon,
+[title*="Double-click"],
+[title*="Press"]                    { display: none !important; }
+
+/* ============================================================
+   SIDEBAR BUTTONS — History items
+   ============================================================ */
+[data-testid="stSidebar"] div[data-testid="stButton"] button {
+    background-color: transparent !important;
+    color: var(--text-muted) !important;
+    border: 1px solid transparent !important;
+    border-radius: 10px !important;
+    font-size: 0.82rem !important;
+    font-weight: 400 !important;
+    text-align: left !important;
+    padding: 8px 11px !important;
+    box-shadow: none !important;
+    transition: all 0.18s ease !important;
+}
+[data-testid="stSidebar"] div[data-testid="stButton"] button:hover {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+    color: var(--navy) !important;
+    border-color: var(--border-glass) !important;
+}
+[data-testid="stSidebar"] div[data-testid="stButton"] button[kind="primary"] {
+    background: rgba(255, 255, 255, 0.75) !important;
+    color: var(--navy) !important;
+    font-weight: 600 !important;
+    border: 1px solid var(--navy-border) !important;
+    border-left: 3px solid var(--accent) !important;
+    box-shadow: 0 2px 10px rgba(30, 58, 95, 0.08) !important;
+}
+
+/* ============================================================
+   STAT CARD — Sidebar (glass + gradient overlay)
+   ============================================================ */
+.stat-card {
+    background:
+        linear-gradient(135deg, rgba(15, 34, 54, 0.92), rgba(45, 82, 134, 0.88));
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 16px;
+    box-shadow: var(--glass-shadow);
+}
+.stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff !important;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+.stat-label {
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.72) !important;
+    margin-top: 3px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* ============================================================
+   MAIN BUTTONS (global fallback) — glass
+   ============================================================ */
+.stButton > button {
+    background: var(--glass-bg) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    color: var(--navy) !important;
+    border: 1px solid var(--border-glass) !important;
+    border-radius: var(--radius-sm) !important;
+    font-size: 0.83rem !important;
+    font-weight: 500 !important;
+    transition: all 0.18s ease !important;
+    box-shadow: var(--glass-shadow) !important;
+}
+.stButton > button:hover {
+    background: rgba(255, 255, 255, 0.8) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: var(--glass-shadow-lg) !important;
+}
+
+/* ============================================================
+   QUICK ACTION CHIPS — glass pills
+   ============================================================ */
+div[data-testid="column"] div[data-testid="stButton"] button {
+    background: var(--glass-bg) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    color: var(--navy) !important;
+    border: 1px solid var(--border-glass) !important;
+    border-radius: 999px !important;
+    font-size: 0.78rem !important;
+    font-weight: 500 !important;
+    padding: 0.4rem 1.05rem !important;
+    box-shadow: var(--glass-shadow) !important;
+    transition: all 0.18s ease !important;
+}
+div[data-testid="column"] div[data-testid="stButton"] button:hover {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-color: var(--accent) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: var(--glass-shadow-lg) !important;
+}
+
+/* ============================================================
+   CHAT INPUT — floating glass bar
+   ============================================================ */
+.stChatInput > div {
+    border-radius: var(--radius) !important;
+    border: 1px solid var(--border-glass) !important;
+    background: var(--glass-bg) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    box-shadow: var(--glass-shadow) !important;
+}
+.stChatInput > div:focus-within {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 3px rgba(59, 125, 216, 0.18), var(--glass-shadow-lg) !important;
+}
+textarea[data-testid="stChatInputTextArea"] {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.9rem !important;
+    color: var(--text-primary) !important;
+    background: transparent !important;
+}
+div[data-testid="stChatInput"] button {
+    background: linear-gradient(135deg, var(--accent), var(--navy)) !important;
+    color: white !important;
+    border-radius: var(--radius-sm) !important;
+    border: none !important;
+}
+
+/* ============================================================
+   CHAT MESSAGES — frosted bubbles
+   ============================================================ */
+[data-testid="stChatMessage"] {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+[data-testid="stChatMessageContent"] {
+    background: var(--glass-bg) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-glass) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: var(--glass-shadow) !important;
+    padding: 14px 18px !important;
+    line-height: 1.68 !important;
+    font-size: 0.9rem !important;
+}
+/* Avatar bulat lembut */
+[data-testid="stChatMessageAvatarUser"],
+[data-testid="stChatMessageAvatarAssistant"] {
+    box-shadow: 0 2px 10px rgba(30, 58, 95, 0.15) !important;
+}
+
+/* ============================================================
+   SOURCE CHIP — glass pill
+   ============================================================ */
+.source-chip {
+    background: rgba(255, 255, 255, 0.6);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--navy-border);
+    color: var(--navy) !important;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    display: inline-block;
+    margin: 2px 3px 2px 0;
+    box-shadow: 0 2px 8px rgba(30, 58, 95, 0.06);
+}
+
+/* ============================================================
+   SCORE PILL — Right panel
+   ============================================================ */
+.score-pill {
+    background: linear-gradient(135deg, rgba(59,125,216,0.14), rgba(110,168,255,0.14));
+    border: 1px solid var(--navy-border);
+    color: var(--navy) !important;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ============================================================
+   CONTAINERS with border (right panel cards) → glass
+   ============================================================ */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--glass-bg-soft) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-glass) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: var(--glass-shadow) !important;
+}
+
+/* Expander → subtle glass */
+[data-testid="stExpander"] details {
+    background: rgba(255, 255, 255, 0.4) !important;
+    border: 1px solid var(--border-glass) !important;
+    border-radius: var(--radius-sm) !important;
+}
+
+/* ============================================================
+   METRICS — RAGAS panel (glass card)
+   ============================================================ */
+div[data-testid="stMetric"] {
+    background: var(--glass-bg) !important;
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border-radius: var(--radius-sm) !important;
+    border: 1px solid var(--border-glass) !important;
+    padding: 12px !important;
+    box-shadow: var(--glass-shadow) !important;
+}
+div[data-testid="stMetric"] label {
+    color: var(--text-muted) !important;
+    font-size: 0.73rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+}
+div[data-testid="stMetricValue"] {
+    color: var(--navy) !important;
+    font-weight: 800 !important;
+    font-size: 1.45rem !important;
+}
+
+/* ============================================================
+   RIGHT PANEL HEADER
+   ============================================================ */
+.right-panel-header {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border-glass);
+    padding-bottom: 10px;
+    letter-spacing: 0.01em;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+header[data-testid="stHeader"] {
+    background-color: transparent !important;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+}
+
+/* ============================================================
+   MARK HIGHLIGHT
+   ============================================================ */
+mark {
+    background: linear-gradient(120deg, rgba(110,168,255,0.35), rgba(155,130,255,0.30));
+    color: #12315e !important;
+    border-radius: 4px;
+    padding: 0 4px;
+    font-weight: 600;
+}
+
+/* ============================================================
+   TYPING INDICATOR — glass
+   ============================================================ */
+.typing-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 11px 15px;
+    background: var(--glass-bg);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius);
+    width: fit-content;
+    box-shadow: var(--glass-shadow);
+}
+.typing-dot {
+    width: 7px;
+    height: 7px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+.typing-dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dot:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); opacity: 0.3; }
+    40%            { transform: scale(1); opacity: 1; }
+}
+
+/* ============================================================
+   EMPTY STATE — Right Panel
+   ============================================================ */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 34px 16px;
+    text-align: center;
+    margin-top: 8px;
+    background: var(--glass-bg-soft);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius);
+}
+.empty-state h4 {
+    color: var(--text-primary) !important;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin: 12px 0 5px 0;
+}
+.empty-state p {
+    font-size: 0.77rem;
+    margin: 0;
+    line-height: 1.55;
+    color: var(--text-muted);
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in-up {
+    animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Scrollbar halus */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+    background: rgba(30, 58, 95, 0.22);
+    border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(30, 58, 95, 0.38); }

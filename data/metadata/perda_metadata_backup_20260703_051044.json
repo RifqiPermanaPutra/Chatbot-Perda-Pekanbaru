@@ -1,0 +1,2705 @@
+[
+  {
+    "id": "perda_001",
+    "judul": "Peraturan Daerah Nomor 1 Tahun 2022 tentang PENDIRIAN BADAN USAHA MILIK DAERAH PT. TRANSPORTASI PEKANBARU MADANI (perseroda)",
+    "nomor": "1",
+    "tahun": 2022,
+    "jenis": "Perda",
+    "tema": "Transportasi dan Perhubungan",
+    "topik": "Lalu Lintas dan Jalan",
+    "subtopik": [
+      "Fasilitas Jalan",
+      "Ketentuan Jalan"
+    ],
+    "file_pdf": "PERDA NO 1 TAHUN 2022 TENTANG PENDIRIAN BADAN USAHA MILIK DAERAH PT. TRANSPORTASI PEKANBARU MADANI (PERSERODA).pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_002",
+    "judul": "Peraturan Daerah Nomor 1 Tahun 2023 tentang PENGELOLAAN KEUANGAN Daerah",
+    "nomor": "1",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NO 1 TAHUN 2023 TTG PENGELOLAAN KEUANGAN DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_003",
+    "judul": "Peraturan Daerah Nomor 1 Tahun 2024 tentang PDRD",
+    "nomor": "1",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERDA NO 1 TAHUN 2024 TENTANG PDRD.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_004",
+    "judul": "Peraturan Daerah Nomor 1 Tahun 2025 RENCANA PEMBANGUNAN JANGKA PANJANG DAERAH Tahun 2025-2045",
+    "nomor": "1",
+    "tahun": 2025,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERDA NO 1 TAHUN 2025 RENCANA PEMBANGUNAN JANGKA PANJANG DAERAH TAHUN 2025-2045.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_005",
+    "judul": "Peraturan Daerah Nomor 10 Tahun 2021 tentang FASILITASI PENCEGAHAN PEMBERANTASAN PENYALAHGUNAAN dan PEREDARAN GELAP NARKOTIKA di KOTA Pekanbaru",
+    "nomor": "10",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERDA NO 10 TAHUN 2021 TENTANG FASILITASI PENCEGAHAN PEMBERANTASAN PENYALAHGUNAAN DAN PEREDARAN GELAP NARKOTIKA DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_006",
+    "judul": "Peraturan Daerah Nomor 2 Tahun 2022 tentang RETRIBUSI PELAYANAN PERSAMPAHAN, Kebersihan",
+    "nomor": "2",
+    "tahun": 2022,
+    "jenis": "Perda",
+    "tema": "Retribusi Daerah",
+    "topik": "Retribusi Persampahan",
+    "subtopik": [
+      "Tarif Retribusi",
+      "Pengelolaan Sampah"
+    ],
+    "file_pdf": "PERDA NO 2 TAHUN 2022 TENTANG RETRIBUSI PELAYANAN PERSAMPAHAN, KEBERSIHAN.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_007",
+    "judul": "Peraturan Daerah Nomor 2 Tahun 2023 tentang PERLINDUNGAN PEREMPUAN dan Anak",
+    "nomor": "2",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Perlindungan Anak dan Perempuan",
+    "subtopik": [
+      "Kota Layak Anak",
+      "Kesejahteraan Anak"
+    ],
+    "file_pdf": "PERDA NO 2 TAHUN 2023 TTG PERLINDUNGAN PEREMPUAN DAN ANAK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_008",
+    "judul": "Peraturan Daerah Nomor 2 Tahun 2024 PENYELENGGARAAN ANGKUTAN UMUM MASSAL di KOTA Pekanbaru",
+    "nomor": "2",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Transportasi dan Perhubungan",
+    "topik": "Angkutan Umum",
+    "subtopik": [
+      "Angkutan Massal",
+      "Tarif Angkutan"
+    ],
+    "file_pdf": "PERDA NO 2 TAHUN 2024 PENYELENGGARAAN ANGKUTAN UMUM MASSAL DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_009",
+    "judul": "Peraturan Daerah Nomor 2 Tahun 2025 RENCANA PEMBANGUNAN JANGKA MENENGAH DAERAH Tahun 2025 - 2029",
+    "nomor": "2",
+    "tahun": 2025,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERDA NO 2 TAHUN 2025 RENCANA PEMBANGUNAN JANGKA MENENGAH DAERAH TAHUN 2025 - 2029.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_010",
+    "judul": "Peraturan Daerah Nomor 3 Tahun 2023 tentang PENYELENGGARAAN KESEJAHTERAAN Sosial",
+    "nomor": "3",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Kesejahteraan Sosial",
+    "subtopik": [
+      "Bantuan Sosial",
+      "Penanganan Fakir Miskin"
+    ],
+    "file_pdf": "PERDA NO 3 TAHUN 2023 TTG PENYELENGGARAAN KESEJAHTERAAN SOSIAL.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_011",
+    "judul": "Peraturan Daerah Nomor 3 Tahun 2024 PERTANGGUNGJAWABAN PELAKSANAAN APBD TA 2023_compressed_compressed",
+    "nomor": "3",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pertanggungjawaban APBD",
+    "subtopik": [
+      "Laporan Realisasi",
+      "Evaluasi Anggaran"
+    ],
+    "file_pdf": "PERDA NO 3 TAHUN 2024 PERTANGGUNGJAWABAN PELAKSANAAN APBD TA 2023_compressed_compressed.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_012",
+    "judul": "Peraturan Daerah Nomor 4 Tahun 2023 tentang PENYELENGGARAAN ADMINISTRASI Kependudukan",
+    "nomor": "4",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Kependudukan",
+    "subtopik": [
+      "Layanan Kependudukan",
+      "Sipil Online"
+    ],
+    "file_pdf": "PERDA NO 4 TAHUN 2023 TTG PENYELENGGARAAN ADMINISTRASI KEPENDUDUKAN.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_013",
+    "judul": "Peraturan Daerah Nomor 4 Tahun 2024 PERUBAHAN atas PERDA Nomor 2 Tahun 2017 tentang HAK KEUANGAN dan ADMINISTRATIF PIMPINAN dan ANGGOTA DEWAN PERWAKILAN RAKYAT DAERAH KOTA Pekanbaru",
+    "nomor": "4",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NO 4 TAHUN 2024 PERUBAHAN ATAS PERDA NO 2 TAHUN 2017 TTG HAK KEUANGAN DAN ADMINISTRATIF PIMPINAN DAN ANGGOTA DEWAN PERWAKILAN RAKYAT DAERAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_014",
+    "judul": "Peraturan Daerah Nomor 5 Tahun 2021 tentang PERLINDUNGAN MASYARAKAT dari PENYEBARAN dan DAMPAK CORONA VIRUS DISEASE 2019",
+    "nomor": "5",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Penanganan COVID-19",
+    "subtopik": [
+      "Perlindungan Masyarakat",
+      "Protokol Kesehatan",
+      "Pemakaman Jenazah"
+    ],
+    "file_pdf": "PERDA NO 5 TAHUN 2021 TENTANG PERLINDUNGAN MASYARAKAT DARI PENYEBARAN DAN DAMPAK CORONA VIRUS DISEASE 2019.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_015",
+    "judul": "Peraturan Daerah Nomor 5 Tahun 2023 tentang PENGELOLAAN AIR LIMBAH Domestik",
+    "nomor": "5",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Air Limbah",
+    "subtopik": [
+      "Limbah Domestik",
+      "UPT Air Limbah"
+    ],
+    "file_pdf": "PERDA NO 5 TAHUN 2023 TTG PENGELOLAAN AIR LIMBAH DOMESTIK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_016",
+    "judul": "Peraturan Daerah Nomor 6 Tahun 2023 tentang PERTANGGUNGJAWABAN PELAKSANAAN ANGGARAN PENDAPATAN dan BELANJA DAERAH TA 2022_11zon",
+    "nomor": "6",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NO 6 TAHUN 2023 TTG PERTANGGUNGJAWABAN PELAKSANAAN ANGGARAN PENDAPATAN DAN BELANJA DAERAH TA 2022_11zon.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_017",
+    "judul": "Peraturan Daerah Nomor 7 Tahun 2021 tentang PERUBAHAN atas PERATURAN DAERAH KOTA PEKANBARU NOMOR 5 Tahun 2021 tentang PERLINDUNGAN MASYARAKAT dari PENYEBARAN dan DAMPAK CORONA VIRUS Disease",
+    "nomor": "7",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Penanganan COVID-19",
+    "subtopik": [
+      "Perlindungan Masyarakat",
+      "Protokol Kesehatan",
+      "Pemakaman Jenazah"
+    ],
+    "file_pdf": "PERDA NO 7 TAHUN 2021 TENTANG PERUBAHAN ATAS PERATURAN DAERAH KOTA PEKANBARU NOMOR 5 TAHUN 2021 TENTANG PERLINDUNGAN MASYARAKAT DARI PENYEBARAN DAN DAMPAK CORONA VIRUS DISEASE.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_018",
+    "judul": "Peraturan Daerah Nomor 7 Tahun 2024 KAWASAN TANPA ROKOK V2",
+    "nomor": "7",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NO 7 TAHUN 2024 KAWASAN TANPA ROKOK v2.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_019",
+    "judul": "Peraturan Daerah Nomor 8 Tahun 2023 tentang ANGGARAN PENDAPATAN dan BELANJA DAERAH Tahun ANGGARAN 2024",
+    "nomor": "8",
+    "tahun": 2023,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NO 8 TAHUN 2023 TENTANG ANGGARAN PENDAPATAN DAN BELANJA DAERAH TAHUN ANGGARAN 2024.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_020",
+    "judul": "Peraturan Daerah Nomor 8 Tahun 2024 ANGGARAN PENDAPATAN dan BELANJA DAERAH Tahun ANGGARAN 2025",
+    "nomor": "8",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NO 8 TAHUN 2024 ANGGARAN PENDAPATAN DAN BELANJA DAERAH TAHUN ANGGARAN 2025.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_021",
+    "judul": "Peraturan Daerah Nomor 9 Tahun 2O2I tentang PERUBAHAN BADAN HUKUM BANK PERKREDITAN RAKYAT PEKANBARU MENJADI PERSEROAN DAERAH BANK PERKREDITAN RAKYAT PEKANBARU Madani",
+    "nomor": "9",
+    "tahun": 2026,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NO 9 TAHUN 2O2I TENTANG PERUBAHAN BADAN HUKUM BANK PERKREDITAN RAKYAT PEKANBARU MENJADI PERSEROAN DAERAH BANK PERKREDITAN RAKYAT PEKANBARU MADANI.pdf",
+    "tanggal_penetapan": "2026-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_022",
+    "judul": "Peraturan Daerah NOMOR 1 Tahun 2020 tentang PERUBATIAN KETIGA atas PERATURAN DAERAH KOTA PEKANBARU NOMOR 2 Tahun 2015 tentang PENYERTAAN MODAL DAERAH dan PENAMBAHAN PENYERTAAN MODAL Daerah",
+    "nomor": "1",
+    "tahun": 2020,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NOMOR 1 TAHUN 2020 TENTANG PERUBATIAN KETIGA ATAS PERATURAN DAERAH KOTA PEKANBARU NOMOR 2 TAHUN 2015 TENTANG PENYERTAAN MODAL DAERAH DAN PENAMBAHAN PENYERTAAN MODAL DAERAH.pdf",
+    "tanggal_penetapan": "2020-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_023",
+    "judul": "Peraturan Daerah NOMOR 1 Tahun 2021 tentang RENCANA INDUK PEMBANGUNAN KEPARIWISATAAN Daerah",
+    "nomor": "1",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERDA NOMOR 1 TAHUN 2021 TENTANG RENCANA INDUK PEMBANGUNAN KEPARIWISATAAN DAERAH.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_024",
+    "judul": "Peraturan Daerah NOMOR 2 Tahun 2014 tentang BANGUNAN Gedung",
+    "nomor": "2",
+    "tahun": 2014,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERDA NOMOR 2 TAHUN 2014 TENTANG BANGUNAN GEDUNG.pdf",
+    "tanggal_penetapan": "2014-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_025",
+    "judul": "Peraturan Daerah NOMOR 2 Tahun 2015 tentang PENYERTAAN MODAL DAERAH dan PENAMBAHAN PENYERTAAN MODAL DAERAH KEPADA BADAN USAHA MILIK DAERAH dan BADAN HUKUM Lainnya",
+    "nomor": "2",
+    "tahun": 2015,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NOMOR 2 TAHUN 2015 TENTANG PENYERTAAN MODAL DAERAH DAN PENAMBAHAN PENYERTAAN MODAL  DAERAH KEPADA BADAN USAHA MILIK DAERAH DAN BADAN HUKUM LAINNYA.pdf",
+    "tanggal_penetapan": "2015-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_026",
+    "judul": "Peraturan Daerah NOMOR 2 Tahun 2020 tentang PENATAAN Kecamatan",
+    "nomor": "2",
+    "tahun": 2020,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NOMOR 2 TAHUN 2020 TENTANG PENATAAN KECAMATAN.pdf",
+    "tanggal_penetapan": "2020-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_027",
+    "judul": "Peraturan Daerah NOMOR 2 Tahun 2021 tentang PENDIDIKAN DINIYAH Nonformal",
+    "nomor": "2",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Pendidikan Keagamaan",
+    "subtopik": [
+      "Madrasah Diniyah",
+      "Pendidikan Nonformal"
+    ],
+    "file_pdf": "PERDA NOMOR 2 TAHUN 2021 TENTANG PENDIDIKAN DINIYAH NONFORMAL.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_028",
+    "judul": "Peraturan Daerah NOMOR 3 Tahun 2014 tentang PENYELENGGARAAN KERJA SAMA Daerah",
+    "nomor": "3",
+    "tahun": 2014,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Kerja Sama Daerah",
+    "subtopik": [
+      "Kerja Sama Antar Daerah",
+      "Sinergi Pembangunan"
+    ],
+    "file_pdf": "PERDA NOMOR 3 TAHUN 2014 TENTANG PENYELENGGARAAN KERJA SAMA DAERAH.pdf",
+    "tanggal_penetapan": "2014-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_029",
+    "judul": "Peraturan Daerah NOMOR 3 Tahun 2021 tentang INOVASI Daerah",
+    "nomor": "3",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NOMOR 3 TAHUN 2021 TENTANG INOVASI DAERAH.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_030",
+    "judul": "Peraturan Daerah NOMOR 4 Tahun 2021 tentang PENYELENGGARAAN PENANGGULANGI BENCANA Daerah",
+    "nomor": "4",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERDA NOMOR 4 TAHUN 2021 TENTANG PENYELENGGARAAN PENANGGULANGI BENCANA DAERAH.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_031",
+    "judul": "Peraturan Daerah NOMOR 5 Tahun 2020 tentang PERUBAHAN atas PERATUTAN DAERAH KOTA PEKANBARU NOMOR 9 Tahun 2016 tentang PEMBENTUKAN dan SUSUNAN PERANGKAT DAERAH KOTA Pekanbaru",
+    "nomor": "5",
+    "tahun": 2020,
+    "jenis": "Perda",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Struktur Organisasi",
+    "subtopik": [
+      "Tugas Pokok Fungsi",
+      "Pembentukan Perangkat Daerah"
+    ],
+    "file_pdf": "PERDA NOMOR 5 TAHUN 2020 TENTANG PERUBAHAN ATAS PERATUTAN DAERAH KOTA PEKANBARU NOMOR 9 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2020-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_032",
+    "judul": "Peraturan Daerah NOMOR 6 Tahun 2020 tentang RENCANA PEMBANGUNAN JANGKA MENENGAH DAERAH Tahun 2017-2022",
+    "nomor": "6",
+    "tahun": 2020,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERDA NOMOR 6 TAHUN 2020 TENTANG RENCANA PEMBANGUNAN JANGKA MENENGAH DAERAH TAHUN 2017-2022.pdf",
+    "tanggal_penetapan": "2020-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_033",
+    "judul": "Peraturan Daerah NOMOR 6 Tahun 2021 tentang RETRIBUSI PELAYANAN Kesehatan",
+    "nomor": "6",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Retribusi Daerah",
+    "topik": "Retribusi Kesehatan",
+    "subtopik": [
+      "Tarif Kesehatan",
+      "Pelayanan Puskesmas/RS"
+    ],
+    "file_pdf": "PERDA NOMOR 6 TAHUN 2021 TENTANG RETRIBUSI PELAYANAN KESEHATAN.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_034",
+    "judul": "Peraturan Daerah NOMOR 6 Tahun 2024 tentang PERUBAHAN ANGGARAN PENDAPATAN dan BELANJA DAERAH Tahun ANGGARAN 2024",
+    "nomor": "6",
+    "tahun": 2024,
+    "jenis": "Perda",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERDA NOMOR 6 TAHUN 2024 TENTANG PERUBAHAN ANGGARAN  PENDAPATAN DAN BELANJA DAERAH TAHUN ANGGARAN 2024.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_035",
+    "judul": "Peraturan Daerah NOMOR 7 Tahun 2020 tentang RENCANA TATA RUANG WILAYAH KOTA PEKANBARU Tahun 2020-2040",
+    "nomor": "7",
+    "tahun": 2020,
+    "jenis": "Perda",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Rencana Tata Ruang",
+    "subtopik": [
+      "Zonasi",
+      "Tata Guna Lahan"
+    ],
+    "file_pdf": "PERDA NOMOR 7 TAHUN 2020 TENTANG RENCANA TATA RUANG WILAYAH KOTA PEKANBARU TAHUN 2020-2040.pdf",
+    "tanggal_penetapan": "2020-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_036",
+    "judul": "Peraturan Daerah NOMOR 8 Tahun 2014 tentang PENGELOLAAN Sampah",
+    "nomor": "8",
+    "tahun": 2014,
+    "jenis": "Perda",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Sampah",
+    "subtopik": [
+      "Sampah Plastik",
+      "Kebersihan Kota"
+    ],
+    "file_pdf": "PERDA NOMOR 8 TAHUN 2014 TENTANG PENGELOLAAN SAMPAH.pdf",
+    "tanggal_penetapan": "2014-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_037",
+    "judul": "Peraturan Daerah NOMOR 8 Tahun 2021 tentang PERUSAHAAN UMUM DAERAH AIR MINUM TIRTA Siak",
+    "nomor": "8",
+    "tahun": 2021,
+    "jenis": "Perda",
+    "tema": "Lingkungan Hidup",
+    "topik": "Penyediaan Air Minum",
+    "subtopik": [
+      "PDAM Tirta Siak",
+      "Sistem Penyediaan"
+    ],
+    "file_pdf": "PERDA NOMOR 8 TAHUN 2021 TENTANG PERUSAHAAN UMUM DAERAH AIR MINUM TIRTA SIAK.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_038",
+    "judul": "Peraturan Daerah NOMOR 9 Tahun 2014 tentang PENGELOLAAN PASAR RAKYAT, PUSAT PERBELANJAAN dan TOKO Swalayan",
+    "nomor": "9",
+    "tahun": 2014,
+    "jenis": "Perda",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Perdagangan dan Pasar",
+    "subtopik": [
+      "Pasar Rakyat",
+      "Toko Swalayan"
+    ],
+    "file_pdf": "PERDA NOMOR 9 TAHUN 2014 TENTANG PENGELOLAAN PASAR RAKYAT, PUSAT PERBELANJAAN DAN TOKO SWALAYAN.pdf",
+    "tanggal_penetapan": "2014-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_039",
+    "judul": "Peraturan Walikota 104 Tahun 2021 PEMBENTUKAN, SUSUNAN, KEDUDUKAN, FUNGSI dan RINCIAN TUGAS KLINIK KONSULTASI Pengamasan",
+    "nomor": "104",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERWA 104 TAHUN 2021 PEMBENTUKAN, SUSUNAN, KEDUDUKAN, FUNGSI DAN RINCIAN TUGAS KLINIK KONSULTASI PENGAMASAN.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_040",
+    "judul": "Peraturan Walikota Nomor 02 Tahun 2025 tentang PENINJAUAN TARIF RETRIBUSI JASA UMUM atas PELAYANAN PARKIR di TEPI JALAN UMUM Paraf",
+    "nomor": "02",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Retribusi Daerah",
+    "topik": "Retribusi Parkir",
+    "subtopik": [
+      "Tarif Parkir",
+      "Lokasi Parkir",
+      "Pengelolaan"
+    ],
+    "file_pdf": "PERWA NO 02 TAHUN 2025 TENTANG PENINJAUAN TARIF RETRIBUSI JASA UMUM ATAS PELAYANAN PARKIR DI TEPI JALAN UMUM paraf.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_041",
+    "judul": "Peraturan Walikota Nomor 1 Tahun 2022 tentang PENETAPAN dan PERTANGGUNGJAWABAN UANG PERSEDIAAN Tahun ANGGARAN 2022",
+    "nomor": "1",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Uang Persediaan",
+    "subtopik": [
+      "Penggunaan UP",
+      "Pertanggungjawaban Bendahara"
+    ],
+    "file_pdf": "PERWA NO 1 TAHUN 2022 TENTANG PENETAPAN DAN PERTANGGUNGJAWABAN UANG PERSEDIAAN TAHUN ANGGARAN 2022.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_042",
+    "judul": "Peraturan Walikota Nomor 1 Tahun 2023 PENYESUAIAN TARIF ANGKUTAN PENUMPANG UMUM dengan ANGKUTAN TAKSI dalam WILAYAH KOTA Pekanbaru",
+    "nomor": "1",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Transportasi dan Perhubungan",
+    "topik": "Angkutan Umum",
+    "subtopik": [
+      "Angkutan Massal",
+      "Tarif Angkutan"
+    ],
+    "file_pdf": "PERWA NO 1 TAHUN 2023 PENYESUAIAN TARIF ANGKUTAN PENUMPANG UMUM DENGAN ANGKUTAN TAKSI DALAM WILAYAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_043",
+    "judul": "Peraturan Walikota Nomor 1 Tahun 2024 PENCABUTAN PERWA Nomor 42 Tahun 2018 tentang TARIF BONGKAR MUAT KOTA PEKANBARU Tahun 2018",
+    "nomor": "1",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 1 TAHUN 2024 PENCABUTAN PERWA NO 42 TAHUN 2018 TENTANG TARIF BONGKAR MUAT KOTA PEKANBARU TAHUN 2018.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_044",
+    "judul": "Peraturan Walikota Nomor 1 Tahun tentang 2025 RENCANA PENCEGAHAN dan PENINGKATAN KUALITAS PERUMAHAN KUMUH dan PERMUKIMAN Kumuh",
+    "nomor": "1",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Perumahan dan Pemukiman Kumuh",
+    "subtopik": [
+      "Kualitas Perumahan",
+      "Pencegahan Kumuh"
+    ],
+    "file_pdf": "PERWA NO 1 TAHUN TENTANG 2025 RENCANA PENCEGAHAN DAN PENINGKATAN KUALITAS PERUMAHAN KUMUH DAN PERMUKIMAN KUMUH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_045",
+    "judul": "Peraturan Walikota Nomor 10 Tahun 2023 TEKNIS PEMBERIAN TUNJANGAN HARI RAYA dan GAJI KETIGA Belas",
+    "nomor": "10",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 10 TAHUN 2023 TEKNIS PEMBERIAN TUNJANGAN HARI RAYA DAN GAJI KETIGA BELAS.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_046",
+    "judul": "Peraturan Walikota Nomor 11 Tahun 2023 tentang RENCANA INDUK SISTEM PENYEDIAAN AIR MINUM KOTA PEKANBARU V2",
+    "nomor": "11",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Penyediaan Air Minum",
+    "subtopik": [
+      "PDAM Tirta Siak",
+      "Sistem Penyediaan"
+    ],
+    "file_pdf": "PERWA NO 11 TAHUN 2023 TTG RENCANA INDUK SISTEM PENYEDIAAN AIR MINUM KOTA PEKANBARU v2.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_047",
+    "judul": "Peraturan Walikota Nomor 11 Tahun 2024 PENGELOLAAN dan PERLINDUNGAN Pohon",
+    "nomor": "11",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Perlindungan RTH dan Pohon",
+    "subtopik": [
+      "Pengelolaan Pohon",
+      "RTH"
+    ],
+    "file_pdf": "PERWA NO 11 TAHUN 2024 PENGELOLAAN DAN PERLINDUNGAN POHON.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_048",
+    "judul": "Peraturan Walikota Nomor 111 Tahun 2021 PERATURAN PELAKSANAANPERATURAN DAERAH KOTA PEKANBARU NOMOR 7 Tahun 2019TENTANG PEI.IYELENGGARAAN KOTA LAYAK Anak",
+    "nomor": "111",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Perlindungan Anak dan Perempuan",
+    "subtopik": [
+      "Kota Layak Anak",
+      "Kesejahteraan Anak"
+    ],
+    "file_pdf": "PERWA NO 111 TAHUN 2021 PERATURAN PELAKSANAANPERATURAN DAERAH KOTA PEKANBARU NOMOR 7 TAHUN 2019TENTANG PEI.IYELENGGARAAN KOTA LAYAK ANAK.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_049",
+    "judul": "Peraturan Walikota Nomor 117 Tahun 2021 PENANGANAN PEMAKAMAN JENAZAH TERIDENTIFIKASI COROIVA YIRUS DISE,ASE 2 O I 9",
+    "nomor": "117",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERWA NO 117 TAHUN 2021 PENANGANAN PEMAKAMAN JENAZAH TERIDENTIFIKASI COROIVA YIRUS DISE,ASE 2 O I 9.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_050",
+    "judul": "Peraturan Walikota Nomor 12 Tahun 2022 tentang PERUBAHAN atas PERATURAN WALIKOTA PEKANBARU NOMOR 100 Tahun 2018 tentang TATA CARA PENGGUNAAN PEMAKAIAN KENDARAAN Dinas",
+    "nomor": "12",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 12 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN WALIKOTA PEKANBARU NOMOR 100 TAHUN 2018 TENTANG TATA CARA PENGGUNAAN PEMAKAIAN KENDARAAN DINAS.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_051",
+    "judul": "Peraturan Walikota Nomor 12 Tahun 2023 JAMINAN KESEHATAN PEKERJA BUKAN PENERIMA UPAH dan Bukan",
+    "nomor": "12",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERWA NO 12 TAHUN 2023 JAMINAN KESEHATAN PEKERJA BUKAN PENERIMA UPAH DAN BUKAN.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_052",
+    "judul": "Peraturan Walikota Nomor 12 Tahun 2024 PEDOMAN PEMBERIAN BELANJA HIBAH dan BELANJA BANTUAN SOSIAL yang BERSUMBER dari APBD",
+    "nomor": "12",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Anggaran Pendapatan Belanja Daerah",
+    "subtopik": [
+      "APBD Induk",
+      "APBD Perubahan"
+    ],
+    "file_pdf": "PERWA NO 12 TAHUN 2024 PEDOMAN PEMBERIAN BELANJA HIBAH DAN BELANJA BANTUAN SOSIAL YANG BERSUMBER DARI APBD.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_053",
+    "judul": "Peraturan Walikota Nomor 120 Tahun 2021 PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH KOTA PEKANBARU Tahun 2021",
+    "nomor": "120",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 120 TAHUN 2021 PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH KOTA PEKANBARU TAHUN 2021.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_054",
+    "judul": "Peraturan Walikota Nomor 13 Tahun 2023 PENYELENGGARAAN SISTEM PEMERINTAHAN BERBASIS Elektronik",
+    "nomor": "13",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Pemerintahan Digital",
+    "subtopik": [
+      "SPBE",
+      "Sistem Informasi"
+    ],
+    "file_pdf": "PERWA NO 13 TAHUN 2023 PENYELENGGARAAN SISTEM PEMERINTAHAN BERBASIS ELEKTRONIK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_055",
+    "judul": "Peraturan Walikota Nomor 14 Tahun 2023 tentang MANAJEMEN TALENTA APARATUR SIPIL NEGARA PEMERINTAH KOTA Pekanbaru",
+    "nomor": "14",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Kependudukan",
+    "subtopik": [
+      "Layanan Kependudukan",
+      "Sipil Online"
+    ],
+    "file_pdf": "PERWA NO 14 TAHUN 2023 TTG MANAJEMEN TALENTA APARATUR SIPIL NEGARA PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_056",
+    "judul": "Peraturan Walikota Nomor 15 Tahun 2019 PENDELEGASIAN WEWENANG PERIZINAN dan NONPERIZINAN KEPADA KEPALA DINAS PENANAMAN MODAL dan PELAYANAN TERPADU SATU Pintu",
+    "nomor": "15",
+    "tahun": 2019,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 15 TAHUN 2019 PENDELEGASIAN WEWENANG PERIZINAN DAN NONPERIZINAN KEPADA KEPALA DINAS PENANAMAN MODAL DAN PELAYANAN TERPADU SATU PINTU.pdf",
+    "tanggal_penetapan": "2019-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_057",
+    "judul": "Peraturan Walikota Nomor 15 Tahun 2022 tentang PENCEGAHAN dan PENANGGULANGAN CORONA VIRUS DISEASE 2019 VARIAN OMICRON SERTA PENEGAKAN PENGGUNAAN APLIKASI PEDULI LINDUNGI (ttd)",
+    "nomor": "15",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Penanganan COVID-19",
+    "subtopik": [
+      "Perlindungan Masyarakat",
+      "Protokol Kesehatan",
+      "Pemakaman Jenazah"
+    ],
+    "file_pdf": "PERWA NO 15 TAHUN 2022 TENTANG PENCEGAHAN DAN PENANGGULANGAN CORONA VIRUS DISEASE 2019 VARIAN OMICRON SERTA PENEGAKAN PENGGUNAAN APLIKASI PEDULI LINDUNGI (TTD).pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_058",
+    "judul": "Peraturan Walikota Nomor 15 Tahun 2023 PERUBAHAN KEDUA atas PERATURAN WALI KOTA Pekanbaru",
+    "nomor": "15",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 15 TAHUN 2023 PERUBAHAN KEDUA ATAS PERATURAN WALI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_059",
+    "judul": "Peraturan Walikota Nomor 16 Tahun 2022 tentang PERUBAHAN KELIMA atas PERWAKO Nomor 206 Tahun 2017 tentang PEMBERIAN PENGURANGAN atau PENGHAPUSAN SANKSI ADMINISTRASI dan PENGURANGAN atau PEMBATALAN KETETAPAN BEA PEROLEHAN (ttd)",
+    "nomor": "16",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 16 TAHUN 2022 TTG PERUBAHAN KELIMA ATAS PERWAKO NO 206 TAHUN 2017 TTG PEMBERIAN PENGURANGAN ATAU PENGHAPUSAN SANKSI ADMINISTRASI DAN PENGURANGAN ATAU PEMBATALAN KETETAPAN BEA PEROLEHAN (TTD).pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_060",
+    "judul": "Peraturan Walikota Nomor 16 Tahun 2024 TATA CARA PENGHAPUSAN PIUTANG PAJAK Daerah",
+    "nomor": "16",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERWA NO 16 TAHUN 2024 TATA CARA PENGHAPUSAN PIUTANG PAJAK DAERAH.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_061",
+    "judul": "Peraturan Walikota Nomor 17 Tahun 2022 tentang PEDOMAN PENGADAAN BARANG dan JASA pada BADAN USAHA MILIK DAERAH PEMERINTAH KOTA PEKANBARU (ttd)",
+    "nomor": "17",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 17 TAHUN 2022 TENTANG PEDOMAN PENGADAAN BARANG DAN JASA PADA BADAN USAHA MILIK DAERAH PEMERINTAH KOTA PEKANBARU (TTD).pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_062",
+    "judul": "Peraturan Walikota Nomor 17 Tahun 2023 RENCANA KERJA PEMERINTAH DAERAH Tahun 2024",
+    "nomor": "17",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 17 TAHUN 2023 RENCANA KERJA PEMERINTAH DAERAH TAHUN 2024.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_063",
+    "judul": "Peraturan Walikota Nomor 17 Tahun 2024 TATA NASKAH DINAS di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "17",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Lingkungan",
+    "subtopik": [
+      "AMDAL",
+      "Pengawasan Lingkungan"
+    ],
+    "file_pdf": "PERWA NO 17 TAHUN 2024 TATA NASKAH DINAS DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_064",
+    "judul": "Peraturan Walikota Nomor 18 Tahun 2022 tentang PENGAWASA LIMBAH dan PENGGOLAHAN LIMBAH BAHAN BERBAHAYA dan BERACUN MEDIS dan NON MEDIS di FASILITASI PELAYANAN KESEHATAN dan USAHA BIDANG Kesehatan",
+    "nomor": "18",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERWA NO 18 TAHUN 2022 TENTANG PENGAWASA LIMBAH DAN PENGGOLAHAN LIMBAH BAHAN BERBAHAYA DAN BERACUN MEDIS DAN NON MEDIS DI FASILITASI PELAYANAN KESEHATAN DAN USAHA BIDANG KESEHATAN.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_065",
+    "judul": "Peraturan Walikota Nomor 18 Tahun 2023 TATA CARA PENGAMANAN dan PEMELIHARAAN BARANG MILIK Daerah",
+    "nomor": "18",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pengelolaan Aset Daerah",
+    "subtopik": [
+      "Inventarisasi BMD",
+      "Sewa Barang Milik Daerah"
+    ],
+    "file_pdf": "PERWA NO 18 TAHUN 2023 TATA CARA PENGAMANAN DAN PEMELIHARAAN BARANG MILIK DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_066",
+    "judul": "Peraturan Walikota Nomor 19 Tahun 2023 PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 188",
+    "nomor": "19",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 19 TAHUN 2023 PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 188.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_067",
+    "judul": "Peraturan Walikota Nomor 2 Tahun 2022 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "2",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 2 TAHUN 2022 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_068",
+    "judul": "Peraturan Walikota Nomor 2 Tahun 2023 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "2",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 2 TAHUN 2023 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_069",
+    "judul": "Peraturan Walikota Nomor 2 Tahun 2024 PERUBAHAN atas PERWA Nomor 135 Tahun 2021 tentang PENYELENGGARAAN PROGRAM JAMINAN SOSIAL Ketenagakerjaan",
+    "nomor": "2",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Kesejahteraan Sosial",
+    "subtopik": [
+      "Bantuan Sosial",
+      "Penanganan Fakir Miskin"
+    ],
+    "file_pdf": "PERWA NO 2 TAHUN 2024 PERUBAHAN ATAS PERWA NO 135 TAHUN 2021 TENTANG PENYELENGGARAAN PROGRAM JAMINAN SOSIAL KETENAGAKERJAAN.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_070",
+    "judul": "Peraturan Walikota Nomor 20 Tahun 2023 PERTANGGUNGJAWABAN PEJABAT PENGELOLA BARANG MILIK Daerah",
+    "nomor": "20",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pengelolaan Aset Daerah",
+    "subtopik": [
+      "Inventarisasi BMD",
+      "Sewa Barang Milik Daerah"
+    ],
+    "file_pdf": "PERWA NO 20 TAHUN 2023 PERTANGGUNGJAWABAN PEJABAT PENGELOLA BARANG MILIK DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_071",
+    "judul": "Peraturan Walikota Nomor 21 Tahun 2023 TATA CARA PEMUSNAHAN BARANG MILIK Daerah",
+    "nomor": "21",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pengelolaan Aset Daerah",
+    "subtopik": [
+      "Inventarisasi BMD",
+      "Sewa Barang Milik Daerah"
+    ],
+    "file_pdf": "PERWA NO 21 TAHUN 2023 TATA CARA PEMUSNAHAN BARANG MILIK DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_072",
+    "judul": "Peraturan Walikota Nomor 22 Tahun 2023 PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 14 Tahun",
+    "nomor": "22",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 22 TAHUN 2023 PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 14 TAHUN.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_073",
+    "judul": "Peraturan Walikota Nomor 22 Tahun 2025 KELAS JABATAN APARATUR SIPIL Negara",
+    "nomor": "22",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Manajemen ASN",
+    "subtopik": [
+      "Pakaian Dinas",
+      "Kelas Jabatan",
+      "Tenaga Profesional"
+    ],
+    "file_pdf": "PERWA NO 22 TAHUN 2025 KELAS JABATAN APARATUR SIPIL NEGARA.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_074",
+    "judul": "Peraturan Walikota Nomor 23 Tahun 2023 PERUBAHAN RENCANA KERJA PEMERINTAH Daerah",
+    "nomor": "23",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 23 TAHUN 2023 PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_075",
+    "judul": "Peraturan Walikota Nomor 24 Tahun 2024 RENCANA KERJA PEMERINTAH DAERAH Tahun 2025",
+    "nomor": "24",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 24 TAHUN 2024 RENCANA KERJA PEMERINTAH DAERAH TAHUN 2025.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_076",
+    "judul": "Peraturan Walikota Nomor 24 Tahun 2024 RENCANA KERJA PEMERINTAH DAERAH Tahun 2025_compressed",
+    "nomor": "24",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 24 TAHUN 2024 RENCANA KERJA PEMERINTAH DAERAH TAHUN 2025_compressed.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_077",
+    "judul": "Peraturan Walikota Nomor 26 Tahun 2024 PENJABARAN PERTANGGUNGJAWABAN PELAKSANAAN APBD TA 2023_compressed",
+    "nomor": "26",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pertanggungjawaban APBD",
+    "subtopik": [
+      "Laporan Realisasi",
+      "Evaluasi Anggaran"
+    ],
+    "file_pdf": "PERWA NO 26 TAHUN 2024 PENJABARAN PERTANGGUNGJAWABAN PELAKSANAAN APBD TA 2023_compressed.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_078",
+    "judul": "Peraturan Walikota Nomor 27 Tahun 2022 tentang PENYELENGGARAAN SANITASI TOTAL BERBASIS Masyarakat",
+    "nomor": "27",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 27 TAHUN 2022 TENTANG PENYELENGGARAAN SANITASI TOTAL BERBASIS MASYARAKAT.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_079",
+    "judul": "Peraturan Walikota Nomor 27 Tahun 2023 tentang PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 105 Tahun 2022 tentang KEBIJAKAN AKUNTANSI PEMERINTAH KOTA PEKANBARU (1)",
+    "nomor": "27",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 27 TAHUN 2023 TTG PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 105 TAHUN 2022 TENTANG KEBIJAKAN AKUNTANSI PEMERINTAH KOTA PEKANBARU (1).pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_080",
+    "judul": "Peraturan Walikota Nomor 27 Tahun 2023 tentang PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 105 Tahun 2022 tentang KEBIJAKAN AKUNTANSI PEMERINTAH KOTA Pekanbaru",
+    "nomor": "27",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 27 TAHUN 2023 TTG PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 105 TAHUN 2022 TENTANG KEBIJAKAN AKUNTANSI PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_081",
+    "judul": "Peraturan Walikota Nomor 27 Tahun 2024 PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH KOTA PEKANBARU Tahun 2024",
+    "nomor": "27",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 27 TAHUN 2024 PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH KOTA PEKANBARU TAHUN 2024.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_082",
+    "judul": "Peraturan Walikota Nomor 28 Tahun 2023 tentang PETUNJUK PELAKSANAAN PERATURAN DAERAH KOTA PEKANBARU NOMOR 08 Tahun 2014 tentang PENGELOLAAN Sampah",
+    "nomor": "28",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Sampah",
+    "subtopik": [
+      "Sampah Plastik",
+      "Kebersihan Kota"
+    ],
+    "file_pdf": "PERWA NO 28 TAHUN 2023 TTG PETUNJUK PELAKSANAAN PERATURAN DAERAH KOTA PEKANBARU NOMOR 08 TAHUN 2014 TENTANG PENGELOLAAN SAMPAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_083",
+    "judul": "Peraturan Walikota Nomor 29 Tahun 2021 KEDUDUKAN, SUSUNAN ORGANISASI, TUGAS dan FUNGSI SERTA TATA KERJA INSPEKTORAT Daerah",
+    "nomor": "29",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Struktur Organisasi",
+    "subtopik": [
+      "Tugas Pokok Fungsi",
+      "Pembentukan Perangkat Daerah"
+    ],
+    "file_pdf": "PERWA NO 29 TAHUN 2021 KEDUDUKAN, SUSUNAN ORGANISASI, TUGAS DAN FUNGSI SERTA TATA KERJA INSPEKTORAT DAERAH.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_084",
+    "judul": "Peraturan Walikota Nomor 29 Tahun 2023 tentang RENCANA AKSI PERKEBUNAN KELAPA SAWIT Berkelanjutan",
+    "nomor": "29",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 29 TAHUN 2023 TTG RENCANA AKSI PERKEBUNAN KELAPA SAWIT BERKELANJUTAN.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_085",
+    "judul": "Peraturan Walikota Nomor 3 Tahun 2023 STANDARISASI HARGA BARANG dan JASA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "3",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Lingkungan",
+    "subtopik": [
+      "AMDAL",
+      "Pengawasan Lingkungan"
+    ],
+    "file_pdf": "PERWA NO 3 TAHUN 2023 STANDARISASI HARGA BARANG DAN JASA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_086",
+    "judul": "Peraturan Walikota Nomor 3 Tahun 2024 PERUBAHAN atas PERWA Nomor 46 Tahun 2023 PENJABARAN APBD KOTA PEKANBARU Tahun ANGGARAN 2024 (lengkap)",
+    "nomor": "3",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Penjabaran APBD",
+    "subtopik": [
+      "Rincian APBD",
+      "Alokasi Belanja"
+    ],
+    "file_pdf": "PERWA NO 3 TAHUN 2024 PERUBAHAN ATAS PERWA NO 46 TAHUN 2023 PENJABARAN APBD KOTA PEKANBARU TAHUN ANGGARAN 2024 (Lengkap).pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_087",
+    "judul": "Peraturan Walikota Nomor 3 Tahun 2025 tentang PERUBAHAN atas PERWA Nomor 35 Tahun 2024 PENJABARAN ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA PEKANBARU Tahun ANGGARAN 2025",
+    "nomor": "3",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 3 TAHUN 2025 TENTANG PERUBAHAN ATAS PERWA NO 35 TAHUN 2024 PENJABARAN ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU TAHUN ANGGARAN 2025.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_088",
+    "judul": "Peraturan Walikota Nomor 30 Tahun 2023 tentang PENANGGULANGAN TUBERKULOSIS di KOTA Pekanbaru",
+    "nomor": "30",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 30 TAHUN 2023 TTG PENANGGULANGAN TUBERKULOSIS DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_089",
+    "judul": "Peraturan Walikota Nomor 31 Tahun 2022 tentang RENCANA PEMBANGUNAN DAERAH Tahun 2023-2026",
+    "nomor": "31",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERWA NO 31 TAHUN 2022 TENTANG RENCANA PEMBANGUNAN DAERAH TAHUN 2023-2026.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_090",
+    "judul": "Peraturan Walikota Nomor 31 Tahun 2023 tentang PEDOMAN PENEGAKAN DISIPLIN APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "31",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Disiplin dan Kinerja ASN",
+    "subtopik": [
+      "Pedoman Disiplin",
+      "Penegakan Aturan"
+    ],
+    "file_pdf": "PERWA NO 31 TAHUN 2023 TTG PEDOMAN PENEGAKAN DISIPLIN APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_091",
+    "judul": "Peraturan Walikota Nomor 32 Tahun 2024 PERUBAHAN atas PERWA Nomor 30 Tahun 2024 PENJABARAN PERUBAHAN ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA PEKANBARU Tahun ANGGARAN 2024",
+    "nomor": "32",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 32 TAHUN 2024 PERUBAHAN ATAS PERWA NO 30 TAHUN 2024 PENJABARAN PERUBAHAN ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU TAHUN ANGGARAN 2024.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_092",
+    "judul": "Peraturan Walikota Nomor 33 Tahun 2023 tentang TATA CARA SEWA BARANG MILIK DAERAH BERUPA TANAH dan atau Bangunan",
+    "nomor": "33",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERWA NO 33 TAHUN 2023 TTG TATA CARA SEWA BARANG MILIK DAERAH BERUPA TANAH DAN ATAU BANGUNAN.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_093",
+    "judul": "Peraturan Walikota Nomor 33 Tahun 2024 PELAKSANAAN PENGELOLAAN AIR LIMBAH Domestik",
+    "nomor": "33",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Air Limbah",
+    "subtopik": [
+      "Limbah Domestik",
+      "UPT Air Limbah"
+    ],
+    "file_pdf": "PERWA NO 33 TAHUN 2024 PELAKSANAAN PENGELOLAAN AIR LIMBAH DOMESTIK.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_094",
+    "judul": "Peraturan Walikota Nomor 33 Tahun 2025 tentang PERUBAHAN atas PERWA Nomor 9 Tahun 2018 tentang PENDIRIAN, PERUBAHAN, PENUTUPAN, dan PENGINTEGRASIAN SATUAN PENDIDIKAN NON Pemerintah",
+    "nomor": "33",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Penyelenggaraan Pendidikan",
+    "subtopik": [
+      "Penerimaan Siswa Baru",
+      "Bantuan Sekolah"
+    ],
+    "file_pdf": "PERWA NO 33 TAHUN 2025 TENTANG PERUBAHAN ATAS PERWA NO 9 TAHUN 2018 TTG PENDIRIAN, PERUBAHAN, PENUTUPAN, DAN PENGINTEGRASIAN SATUAN PENDIDIKAN NON PEMERINTAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_095",
+    "judul": "Peraturan Walikota Nomor 34 Tahun 2023 tentang PENANGANAN KAWASAN KUMUH SECARA TERINTEGRASI dan Terarah",
+    "nomor": "34",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Perumahan dan Pemukiman Kumuh",
+    "subtopik": [
+      "Kualitas Perumahan",
+      "Pencegahan Kumuh"
+    ],
+    "file_pdf": "PERWA NO 34 TAHUN 2023 TTG PENANGANAN KAWASAN KUMUH SECARA TERINTEGRASI DAN TERARAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_096",
+    "judul": "Peraturan Walikota Nomor 34 Tahun 2024 PEMBEBASAN BEA PEROLEHAN HAK atas TANAH dan BANGUNAN BAGI MASYARAKAT BERPENGHASILAN Rendah",
+    "nomor": "34",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERWA NO 34 TAHUN 2024 PEMBEBASAN BEA PEROLEHAN HAK ATAS TANAH DAN BANGUNAN BAGI MASYARAKAT BERPENGHASILAN RENDAH.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_097",
+    "judul": "Peraturan Walikota Nomor 35 Tahun 2022 tentang PERUBAHAN atas PERATURAN WALIKOTA PEKANBARU NOMOR 100 Tahun 2019 tentang PEMANFAATAN TANAH HAK PENGELOLAAN LAHAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "35",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERWA NO 35 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN WALIKOTA PEKANBARU NOMOR 100 TAHUN 2019 TENTANG PEMANFAATAN TANAH HAK PENGELOLAAN LAHAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_098",
+    "judul": "Peraturan Walikota Nomor 35 Tahun 2024 PENJABARAN ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA PEKANBARU Tahun ANGGARAN 2025",
+    "nomor": "35",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 35 TAHUN 2024 PENJABARAN ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU TAHUN ANGGARAN 2025.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_099",
+    "judul": "Peraturan Walikota Nomor 36 Tahun 2022 tentang TEKNIS PEMBERIAN TUNJANGAN HARI RAYA dan GAJI KETIGA BELAS yang BERSUMBER dari ANGGARAN PENDAPATAN dan BELANJA DAERAH Tahun 2022",
+    "nomor": "36",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 36 TAHUN 2022 TENTANG TEKNIS PEMBERIAN TUNJANGAN HARI RAYA DAN GAJI KETIGA BELAS YANG BERSUMBER DARI ANGGARAN PENDAPATAN DAN BELANJA DAERAH TAHUN 2022.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_100",
+    "judul": "Peraturan Walikota Nomor 36 Tahun 2023 tentang TATA CARA PERGESERAN ANGGARAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "36",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 36 TAHUN 2023 TTG TATA CARA PERGESERAN ANGGARAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_101",
+    "judul": "Peraturan Walikota Nomor 36 Tahun 2024 KEDUDUKAN, SUSUNAN ORGANISASI, TUGAS dan FUNGSI SERTA TATA KERJA PERANGKAT DAERAH KOTA Pekanbaru_compressed",
+    "nomor": "36",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Struktur Organisasi",
+    "subtopik": [
+      "Tugas Pokok Fungsi",
+      "Pembentukan Perangkat Daerah"
+    ],
+    "file_pdf": "PERWA NO 36 TAHUN 2024 KEDUDUKAN, SUSUNAN ORGANISASI, TUGAS DAN FUNGSI SERTA TATA KERJA PERANGKAT DAERAH KOTA PEKANBARU_compressed.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_102",
+    "judul": "Peraturan Walikota Nomor 37 Tahun 2024 PEMBEBASAN RETRIBUSI PERSETUJUAN BANGUNAN GEDUNG BAGI MASYARAKAT BERPENGHASILAN Rendah",
+    "nomor": "37",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Retribusi Daerah",
+    "topik": "Retribusi Bangunan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "PBG"
+    ],
+    "file_pdf": "PERWA NO 37 TAHUN 2024 PEMBEBASAN RETRIBUSI PERSETUJUAN BANGUNAN GEDUNG BAGI MASYARAKAT BERPENGHASILAN RENDAH.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_103",
+    "judul": "Peraturan Walikota Nomor 38 Tahun 2022 tentang PEKANBARU INVESTMENT Centre",
+    "nomor": "38",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pariwisata dan Investasi",
+    "subtopik": [
+      "Pariwisata Daerah",
+      "Kemudahan Berusaha"
+    ],
+    "file_pdf": "PERWA NO 38 TAHUN 2022 TENTANG PEKANBARU INVESTMENT CENTRE.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_104",
+    "judul": "Peraturan Walikota Nomor 38 Tahun tentang 2024 PETUNJUK TEKNIS PELAKSANAAN INVENTARISASI BARANG MILIK Daerah",
+    "nomor": "38",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pengelolaan Aset Daerah",
+    "subtopik": [
+      "Inventarisasi BMD",
+      "Sewa Barang Milik Daerah"
+    ],
+    "file_pdf": "PERWA NO 38 TAHUN TENTANG 2024 PETUNJUK TEKNIS PELAKSANAAN INVENTARISASI BARANG MILIK DAERAH.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_105",
+    "judul": "Peraturan Walikota Nomor 39 Tahun 2022 tentang PEDOMAN UJI KELAYAKAN dan KEPATUTAN BAGI PENGURUS dan PENGAWAS KOPERASI di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "39",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Lingkungan",
+    "subtopik": [
+      "AMDAL",
+      "Pengawasan Lingkungan"
+    ],
+    "file_pdf": "PERWA NO 39 TAHUN 2022 TENTANG PEDOMAN UJI KELAYAKAN DAN KEPATUTAN BAGI PENGURUS DAN PENGAWAS KOPERASI DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_106",
+    "judul": "Peraturan Walikota Nomor 39 Tahun 2025 tentang RENCANA KERJA PEMERINTAH DAERAH Tahun 2026",
+    "nomor": "39",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 39 TAHUN 2025 TENTANG RENCANA KERJA PEMERINTAH DAERAH TAHUN 2026.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_107",
+    "judul": "Peraturan Walikota Nomor 4 Tahun 2023 tentang STANDARISASI HARGA BARANG dan JASA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "4",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Lingkungan",
+    "subtopik": [
+      "AMDAL",
+      "Pengawasan Lingkungan"
+    ],
+    "file_pdf": "PERWA NO 4 TAHUN 2023 TTG STANDARISASI HARGA BARANG DAN JASA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_108",
+    "judul": "Peraturan Walikota Nomor 4 Tahun 2024 POLA TATA KELOLA pada UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH pada DINAS PEKERJAAN UMUM dan PENATAAN RUANG KOTA Pekanbaru",
+    "nomor": "4",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Air Limbah",
+    "subtopik": [
+      "Limbah Domestik",
+      "UPT Air Limbah"
+    ],
+    "file_pdf": "PERWA NO 4 TAHUN 2024 POLA TATA KELOLA PADA UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH PADA DINAS PEKERJAAN UMUM DAN PENATAAN RUANG KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_109",
+    "judul": "Peraturan Walikota Nomor 4 Tahun tentang 2025 PERUBAHAN KEDUA atas PERWA Nomor 35 Tahun 2024 PENJABARAN ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA PEKANBARU Tahun ANGGARAN 2025",
+    "nomor": "4",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 4 TAHUN TENTANG 2025 PERUBAHAN KEDUA ATAS PERWA NO 35 TAHUN 2024 PENJABARAN ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU TAHUN ANGGARAN 2025.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_110",
+    "judul": "Peraturan Walikota Nomor 40 Tahun 2022 tentang RENCANA STRATEGIS PERANGKAT DAERAH KOTA PEKANBARU Tahun 2023-2026",
+    "nomor": "40",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Struktur Organisasi",
+    "subtopik": [
+      "Tugas Pokok Fungsi",
+      "Pembentukan Perangkat Daerah"
+    ],
+    "file_pdf": "PERWA NO 40 TAHUN 2022 TENTANG RENCANA STRATEGIS PERANGKAT DAERAH KOTA PEKANBARU TAHUN 2023-2026.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_111",
+    "judul": "Peraturan Walikota Nomor 40 Tahun 2023 PERUBAHAN KEDUA atas PERWA Nomor 62 Tahun 2021 tentang PEDOMAN PERJALANAN DINAS yang BERSUMBER dari APBD KOTA PEKANBARU Ok",
+    "nomor": "40",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Anggaran Pendapatan Belanja Daerah",
+    "subtopik": [
+      "APBD Induk",
+      "APBD Perubahan"
+    ],
+    "file_pdf": "PERWA NO 40 TAHUN 2023 PERUBAHAN KEDUA ATAS PERWA NO 62 TAHUN 2021 TENTANG PEDOMAN PERJALANAN DINAS YANG BERSUMBER DARI APBD KOTA PEKANBARU OK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_112",
+    "judul": "Peraturan Walikota Nomor 40 Tahun 2025 tentang PEDOMAN PEMBERIAN BEASISWA Pendidikan",
+    "nomor": "40",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Beasiswa Pendidikan",
+    "subtopik": [
+      "Syarat Penerimaan",
+      "Beasiswa Prestasi"
+    ],
+    "file_pdf": "PERWA NO 40 TAHUN 2025 TENTANG PEDOMAN PEMBERIAN BEASISWA PENDIDIKAN.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_113",
+    "judul": "Peraturan Walikota Nomor 42 Tahun 2022 tentang PETUNJUK TEKNIS dan TATA CARA PENERBITAN SKPP di LINGKUNGAN PEMKO Pekanbaru",
+    "nomor": "42",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Lingkungan",
+    "subtopik": [
+      "AMDAL",
+      "Pengawasan Lingkungan"
+    ],
+    "file_pdf": "PERWA NO 42 TAHUN 2022 TENTANG PETUNJUK TEKNIS DAN TATA CARA PENERBITAN SKPP DI LINGKUNGAN PEMKO PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_114",
+    "judul": "Peraturan Walikota Nomor 43 Tahun 2023 RENCANA STRATEGIS UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH pada DINAS PEKERJAAN UMUM dan PENATAAN RUANG KOTA Pekanbaru",
+    "nomor": "43",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Air Limbah",
+    "subtopik": [
+      "Limbah Domestik",
+      "UPT Air Limbah"
+    ],
+    "file_pdf": "PERWA NO 43 TAHUN 2023 RENCANA STRATEGIS UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH PADA DINAS PEKERJAAN UMUM DAN PENATAAN RUANG KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_115",
+    "judul": "Peraturan Walikota Nomor 44 Tahun 2022 tentang KAWASAN JALAN AGUS SALIM SEBAGAI PUSAT KULINER KOTA Pekanbaru",
+    "nomor": "44",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 44 TAHUN 2022 TENTANG KAWASAN JALAN AGUS SALIM SEBAGAI PUSAT KULINER KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_116",
+    "judul": "Peraturan Walikota Nomor 44 Tahun 2023 tentang SISTEM KERJA APARATUR SIPIL Negara",
+    "nomor": "44",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Kependudukan",
+    "subtopik": [
+      "Layanan Kependudukan",
+      "Sipil Online"
+    ],
+    "file_pdf": "PERWA NO 44 TAHUN 2023 TTG SISTEM KERJA APARATUR SIPIL NEGARA.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_117",
+    "judul": "Peraturan Walikota Nomor 45 Tahun 2022 tentang APLIKASI BAHAS LEGISLASI di TANGAN Sekarang",
+    "nomor": "45",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 45 TAHUN 2022 TENTANG APLIKASI BAHAS LEGISLASI DI TANGAN SEKARANG.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_118",
+    "judul": "Peraturan Walikota Nomor 45 Tahun 2023 tentang PERUBAHAN atas PERATURAN WALI KOTA NOMOR 2 Tahun 2023 tentang TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru-2",
+    "nomor": "45",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 45 TAHUN 2023 TTG PERUBAHAN ATAS PERATURAN WALI KOTA NOMOR 2 TAHUN 2023 TTG TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU-2.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_119",
+    "judul": "Peraturan Walikota Nomor 46 Tahun 2023 PENJABARAN APBD TA 2024",
+    "nomor": "46",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Penjabaran APBD",
+    "subtopik": [
+      "Rincian APBD",
+      "Alokasi Belanja"
+    ],
+    "file_pdf": "PERWA NO 46 TAHUN 2023 PENJABARAN APBD TA 2024.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_120",
+    "judul": "Peraturan Walikota Nomor 5 Tahun 2023 PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 62 Tahun 2021",
+    "nomor": "5",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 5 TAHUN 2023 PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 62 TAHUN 2021.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_121",
+    "judul": "Peraturan Walikota Nomor 5 Tahun 2024 STANDAR PELAYANAN MINIMAL UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH pada DINAS PEKERJAAN UMUM dan PENATAAN RUANG KOTA Pekanbaru",
+    "nomor": "5",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Air Limbah",
+    "subtopik": [
+      "Limbah Domestik",
+      "UPT Air Limbah"
+    ],
+    "file_pdf": "PERWA NO 5 TAHUN 2024 STANDAR PELAYANAN MINIMAL UNIT PELAKSANA TEKNIS PENGELOLAAN AIR LIMBAH PADA DINAS PEKERJAAN UMUM DAN PENATAAN RUANG KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_122",
+    "judul": "Peraturan Walikota Nomor 50 Tahun 2021 PERUBAHAN atas PERATURAN WALIKOTA PEKANBARU NOMOR 24 Tahun 2013 tentang PEI,TYELENGGARAAN REKLAME di KOTA Pekanbaru",
+    "nomor": "50",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pariwisata dan Investasi",
+    "subtopik": [
+      "Pariwisata Daerah",
+      "Kemudahan Berusaha"
+    ],
+    "file_pdf": "PERWA NO 50 TAHUN 2021 PERUBAHAN ATAS PERATURAN WALIKOTA PEKANBARU NOMOR 24 TAHUN 2013 TENTANG PEI,TYELENGGARAAN REKLAME DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_123",
+    "judul": "Peraturan Walikota Nomor 55 Tahun 2021 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAHAN KOTA Pekanbaru",
+    "nomor": "55",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 55 TAHUN 2021 TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAHAN KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_124",
+    "judul": "Peraturan Walikota Nomor 59 Tahun 2022 tentang SISTEM LAYANAN dan RUJUKAN TERPADU MADANI BERTUAH PENANGANAN FAKIR MISKIN dan PEMERLU PELAYANAN KESEJAHTERAAN SOSIAL KOTA Pekanbaru",
+    "nomor": "59",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Kesejahteraan Sosial",
+    "subtopik": [
+      "Bantuan Sosial",
+      "Penanganan Fakir Miskin"
+    ],
+    "file_pdf": "PERWA NO 59 TAHUN 2022 TENTANG SISTEM LAYANAN DAN RUJUKAN TERPADU MADANI BERTUAH PENANGANAN FAKIR MISKIN DAN PEMERLU PELAYANAN KESEJAHTERAAN SOSIAL KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_125",
+    "judul": "Peraturan Walikota Nomor 6 Tahun 2023 PENGURANGAN PENGGUNAAN KANTONG Plastik",
+    "nomor": "6",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Sampah",
+    "subtopik": [
+      "Sampah Plastik",
+      "Kebersihan Kota"
+    ],
+    "file_pdf": "PERWA NO 6 TAHUN 2023 PENGURANGAN PENGGUNAAN KANTONG PLASTIK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_126",
+    "judul": "Peraturan Walikota Nomor 6 Tahun 2024 TATA CARA PENGGUNAAN dan PENYELENGGARAAN KARTU KREDIT PEMERINTAH DAERAH untuk PELAKSANAAN APBD",
+    "nomor": "6",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Anggaran Pendapatan Belanja Daerah",
+    "subtopik": [
+      "APBD Induk",
+      "APBD Perubahan"
+    ],
+    "file_pdf": "PERWA NO 6 TAHUN 2024 TATA CARA PENGGUNAAN DAN PENYELENGGARAAN KARTU KREDIT PEMERINTAH DAERAH UNTUK PELAKSANAAN APBD.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_127",
+    "judul": "Peraturan Walikota Nomor 62 Tahun 2021 PEDOMAN PERJALANAN DINAS yang BERSUMBER dari ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA Pekanbaru",
+    "nomor": "62",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 62 TAHUN 2021 PEDOMAN PERJALANAN DINAS YANG BERSUMBER DARI ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_128",
+    "judul": "Peraturan Walikota Nomor 62 Tahun 2022 tentang SISTEM DATA dan INFORMASI KEPARIWISATAAN APLIKASI SMART Tourism",
+    "nomor": "62",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Pariwisata dan Investasi",
+    "subtopik": [
+      "Pariwisata Daerah",
+      "Kemudahan Berusaha"
+    ],
+    "file_pdf": "PERWA NO 62 TAHUN 2022 TENTANG SISTEM DATA DAN INFORMASI KEPARIWISATAAN APLIKASI SMART TOURISM.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_129",
+    "judul": "Peraturan Walikota Nomor 64 Tahun 2021 PERUBAHAN atas PERATURAN WALIKOTA PEKANBARU NOMOR 55 Tahun 2021 tentang TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH KOTA Pekanbaru",
+    "nomor": "64",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Tunjangan dan Kesejahteraan",
+    "subtopik": [
+      "Tambahan Penghasilan Pegawai",
+      "Gaji Ketiga Belas"
+    ],
+    "file_pdf": "PERWA NO 64 TAHUN 2021 PERUBAHAN ATAS PERATURAN WALIKOTA PEKANBARU NOMOR 55 TAHUN 2021 TENTANG TAMBAHAN PENGHASILAN PEGAWAI APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_130",
+    "judul": "Peraturan Walikota Nomor 67 Tahun 2021 PEDOMAN PENGELOLAAN dan PEMANFAATAN DANA BANTUAN OPERASIONAL KESEHATAN KOTA PEKANBARU Tahun ANGGARAN 2021",
+    "nomor": "67",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 67 TAHUN 2021 PEDOMAN PENGELOLAAN DAN PEMANFAATAN DANA BANTUAN OPERASIONAL KESEHATAN KOTA PEKANBARU TAHUN ANGGARAN 2021.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_131",
+    "judul": "Peraturan Walikota Nomor 7 Tahun 2023 TATA CARA PENGHAPUSAN PIUTANG PAJAK Daerah",
+    "nomor": "7",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERWA NO 7 TAHUN 2023 TATA CARA PENGHAPUSAN PIUTANG PAJAK DAERAH.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_132",
+    "judul": "Peraturan Walikota Nomor 7 Tahun 2024 tentang NOMOR POKOK WAJIB PAJAK Daerah",
+    "nomor": "7",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERWA NO 7 TAHUN 2024 TENTANG NOMOR POKOK WAJIB PAJAK DAERAH.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_133",
+    "judul": "Peraturan Walikota Nomor 70 Tahun 2021 TEKNIS PEMBERIAN TUNJANGAN HARI RAYA dan GAJI KETIGA BELAS KEPADA APARATUR SIPIL NEGARA Tahun 2O21 yang BERSUMBER dari ANGGARAN PENDAPATAN dan BELANJA DAERAH KOTA Pekanbaru",
+    "nomor": "70",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NO 70 TAHUN 2021 TEKNIS PEMBERIAN TUNJANGAN HARI RAYA DAN GAJI KETIGA BELAS KEPADA APARATUR SIPIL NEGARA TAHUN 2O21 YANG BERSUMBER DARI ANGGARAN PENDAPATAN DAN BELANJA DAERAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_134",
+    "judul": "Peraturan Walikota Nomor 76 Tahun 2021 POLA TATA KELOLA BADAN LAYANAN UMUM DAERAH pada UNIT PELAKSANA TEKNIS PERPARKIRAN DINAS PERHUBUNGAN KOTA Pekanbaru",
+    "nomor": "76",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Transportasi dan Perhubungan",
+    "topik": "Perparkiran",
+    "subtopik": [
+      "Tata Cara Parkir",
+      "Pengelolaan Parkir"
+    ],
+    "file_pdf": "PERWA NO 76 TAHUN 2021 POLA TATA KELOLA BADAN LAYANAN UMUM DAERAH PADA UNIT PELAKSANA TEKNIS PERPARKIRAN DINAS PERHUBUNGAN KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_135",
+    "judul": "Peraturan Walikota Nomor 78 Tahun 2022 tentang PENYELENGGARAAN PERIZINAN BERUSAHA di KOTA Pekanbaru",
+    "nomor": "78",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 78 TAHUN 2022 TENTANG PENYELENGGARAAN PERIZINAN BERUSAHA DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_136",
+    "judul": "Peraturan Walikota Nomor 8 Tahun 2022 tentang BADAN LAYANAN UMUM DAERAH RUMAH SAKIT DAERAH MADANI KOTA PEKANBARU (salinan)",
+    "nomor": "8",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 8 TAHUN 2022 TENTANG BADAN LAYANAN UMUM DAERAH RUMAH SAKIT DAERAH MADANI KOTA PEKANBARU (SALINAN).pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_137",
+    "judul": "Peraturan Walikota Nomor 8 Tahun 2023 PENGURANGAN PENGGUNAAN KANTONG Plastik",
+    "nomor": "8",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Sampah",
+    "subtopik": [
+      "Sampah Plastik",
+      "Kebersihan Kota"
+    ],
+    "file_pdf": "PERWA NO 8 TAHUN 2023 PENGURANGAN PENGGUNAAN KANTONG PLASTIK.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_138",
+    "judul": "Peraturan Walikota Nomor 8 Tahun 2024 PENINGKATAN MUTU PENDIDIKAN MELALUI KEBIJAKAN MERDEKA Belajar",
+    "nomor": "8",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Penyelenggaraan Pendidikan",
+    "subtopik": [
+      "Penerimaan Siswa Baru",
+      "Bantuan Sekolah"
+    ],
+    "file_pdf": "PERWA NO 8 TAHUN 2024 PENINGKATAN MUTU PENDIDIKAN MELALUI KEBIJAKAN MERDEKA BELAJAR.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_139",
+    "judul": "Peraturan Walikota Nomor 8 Tahun 2025 tentang PAKAIAN DINAS APARATUR SIPIL NEGARA di LINGKUNGAN PEMERINTAH Daerah",
+    "nomor": "8",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Manajemen ASN",
+    "subtopik": [
+      "Pakaian Dinas",
+      "Kelas Jabatan",
+      "Tenaga Profesional"
+    ],
+    "file_pdf": "PERWA NO 8 TAHUN 2025 TENTANG PAKAIAN DINAS APARATUR SIPIL NEGARA DI LINGKUNGAN PEMERINTAH DAERAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_140",
+    "judul": "Peraturan Walikota Nomor 87 Tahun 2021 TARIF PELAYANAN KESEHATAN pada BADAN LAYANAN UMUM DAERAH PUSAT KESEHATAN MASYARAKAT KOTA Pekanbaru",
+    "nomor": "87",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Layanan Kesehatan",
+    "subtopik": [
+      "RSD Madani",
+      "Puskesmas",
+      "Klinik Konsultasi"
+    ],
+    "file_pdf": "PERWA NO 87 TAHUN 2021 TARIF PELAYANAN KESEHATAN PADA BADAN LAYANAN UMUM DAERAH PUSAT KESEHATAN MASYARAKAT KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_141",
+    "judul": "Peraturan Walikota Nomor 9 Tahun 2022 tentang POLA PENGELOLAAN KEUANGAN BADAN LAYANAN UMUM DAERAH pada UNIT PELAKSANA TEKNIS PERPARKIRAN DINAS PERHUBUNGAN KOTA Pekanbaru",
+    "nomor": "9",
+    "tahun": 2022,
+    "jenis": "Perwa",
+    "tema": "Transportasi dan Perhubungan",
+    "topik": "Perparkiran",
+    "subtopik": [
+      "Tata Cara Parkir",
+      "Pengelolaan Parkir"
+    ],
+    "file_pdf": "PERWA NO 9 TAHUN 2022 TENTANG POLA PENGELOLAAN KEUANGAN BADAN LAYANAN UMUM DAERAH PADA UNIT PELAKSANA TEKNIS PERPARKIRAN DINAS PERHUBUNGAN KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2022-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_142",
+    "judul": "Peraturan Walikota Nomor 9 Tahun 2023 BIAYA PENUNJANG OPERASIONAL WALI Kota",
+    "nomor": "9",
+    "tahun": 2023,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NO 9 TAHUN 2023 BIAYA PENUNJANG OPERASIONAL WALI KOTA.pdf",
+    "tanggal_penetapan": "2023-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_143",
+    "judul": "Peraturan Walikota Nomor 9 Tahun 2024 KETENTUAN TEKNIS KAWASAN Perumahan",
+    "nomor": "9",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Perumahan dan Pemukiman Kumuh",
+    "subtopik": [
+      "Kualitas Perumahan",
+      "Pencegahan Kumuh"
+    ],
+    "file_pdf": "PERWA NO 9 TAHUN 2024 KETENTUAN TEKNIS KAWASAN PERUMAHAN.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_144",
+    "judul": "Peraturan Walikota Nomor 93 Tahun 2021 PEDOMAN PENERIMAAN PESERTA DIDIK BARU pada TAMAN KANAK-KANAK, SEKOLAH DASAR, dan SEKOLAH MENENGAH PERTAMA NEGERI KOTA PEKANBARU Tahun PELAJARAN 2021 2022",
+    "nomor": "93",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Perlindungan Anak dan Perempuan",
+    "subtopik": [
+      "Kota Layak Anak",
+      "Kesejahteraan Anak"
+    ],
+    "file_pdf": "PERWA NO 93 TAHUN 2021 PEDOMAN PENERIMAAN PESERTA DIDIK BARU PADA TAMAN KANAK-KANAK, SEKOLAH DASAR, DAN SEKOLAH MENENGAH PERTAMA NEGERI KOTA PEKANBARU TAHUN PELAJARAN 2021 2022.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_145",
+    "judul": "Peraturan Walikota Nomor 94 Tahun 2021 PENANGANAN PEMAKAMAN JENAZAH TERIDENTIFIKASI CORONA VIRUS DISEASE 2oi9",
+    "nomor": "94",
+    "tahun": 2021,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Penanganan COVID-19",
+    "subtopik": [
+      "Perlindungan Masyarakat",
+      "Protokol Kesehatan",
+      "Pemakaman Jenazah"
+    ],
+    "file_pdf": "PERWA NO 94 TAHUN 2021 PENANGANAN PEMAKAMAN JENAZAH TERIDENTIFIKASI CORONA VIRUS DISEASE 2OI9.pdf",
+    "tanggal_penetapan": "2021-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_146",
+    "judul": "Peraturan Walikota NOMOR 1 Tahun 2026 tentang PENGELOLAAN PEGAWAI yang BERASAL dari TENAGA PROFESIONAL LAINNYA pada BADAN LAYANAN UMUM DAERAH PUSAT KESEHATAN Masyarakat",
+    "nomor": "1",
+    "tahun": 2026,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Manajemen ASN",
+    "subtopik": [
+      "Pakaian Dinas",
+      "Kelas Jabatan",
+      "Tenaga Profesional"
+    ],
+    "file_pdf": "PERWA NOMOR 1 TAHUN 2026 TENTANG PENGELOLAAN PEGAWAI YANG BERASAL DARI TENAGA PROFESIONAL LAINNYA PADA BADAN LAYANAN UMUM DAERAH PUSAT KESEHATAN MASYARAKAT.pdf",
+    "tanggal_penetapan": "2026-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_147",
+    "judul": "Peraturan Walikota NOMOR 18 Tahun 2024 PELAKSANAAN KURIKULUM MUATAN Lokal",
+    "nomor": "18",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Kurikulum Sekolah",
+    "subtopik": [
+      "Muatan Lokal",
+      "Kurikulum Merdeka"
+    ],
+    "file_pdf": "PERWA NOMOR 18 TAHUN 2024 PELAKSANAAN KURIKULUM MUATAN LOKAL.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_148",
+    "judul": "Peraturan Walikota NOMOR 19 Tahun 2024 PENYELENGGARAAN PROGRAM Imunisasi",
+    "nomor": "19",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Kesehatan dan Sosial",
+    "topik": "Kesehatan Masyarakat",
+    "subtopik": [
+      "Program Imunisasi",
+      "Penanggulangan Penyakit"
+    ],
+    "file_pdf": "PERWA NOMOR 19 TAHUN 2024 PENYELENGGARAAN PROGRAM IMUNISASI.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_149",
+    "judul": "Peraturan Walikota NOMOR 20 Tahun 2024 tentang SISTEM PELAYANAN KEPENDUDUKAN SECARA DARING pada DINAS KEPENDUDUKAN dan PENCATATAN Sipil",
+    "nomor": "20",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Kependudukan",
+    "subtopik": [
+      "Layanan Kependudukan",
+      "Sipil Online"
+    ],
+    "file_pdf": "PERWA NOMOR 20 TAHUN 2024 TENTANG SISTEM PELAYANAN KEPENDUDUKAN SECARA DARING PADA DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_150",
+    "judul": "Peraturan Walikota NOMOR 20 Tahun 2025 tentang KAJIAN RISIKO BENCANA KOTA Pekanbaru",
+    "nomor": "20",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NOMOR 20 TAHUN 2025 TENTANG KAJIAN RISIKO BENCANA KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_151",
+    "judul": "Peraturan Walikota NOMOR 22 Tahun 2024 tentang PERUBAHAN atas PERATURAN WALI KOTA PEKANBARU NOMOR 78 Tahun 2022 tentang PENYELENGGARAAN PERIZINAN BERUSAHA di KOTA Pekanbaru",
+    "nomor": "22",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NOMOR 22 TAHUN 2024 TENTANG PERUBAHAN ATAS PERATURAN WALI KOTA PEKANBARU NOMOR 78 TAHUN 2022 TENTANG PENYELENGGARAAN PERIZINAN BERUSAHA DI KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_152",
+    "judul": "Peraturan Walikota NOMOR 23 Tahun 2025 tentang PENYELENGGARAAN KOPERASI KELURAHAN MERAH Putih",
+    "nomor": "23",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Ekonomi dan BUMD",
+    "topik": "Koperasi",
+    "subtopik": [
+      "Koperasi Kelurahan",
+      "Pengawas Koperasi"
+    ],
+    "file_pdf": "PERWA NOMOR 23 TAHUN 2025 TENTANG PENYELENGGARAAN KOPERASI KELURAHAN MERAH PUTIH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_153",
+    "judul": "Peraturan Walikota NOMOR 25 Tahun 2024 tentang PETUNJUK TEKNIS PELAKSANAAN PERJANJIAN KERJA SAMA dalam PENYELENGGARAAN ADMINISTRASI KEPENDUDUKAN pada DINAS KEPENDUDUKAN dan PENCATATAN Sipil",
+    "nomor": "25",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Kependudukan",
+    "subtopik": [
+      "Layanan Kependudukan",
+      "Sipil Online"
+    ],
+    "file_pdf": "PERWA NOMOR 25 TAHUN 2024 TENTANG PETUNJUK TEKNIS PELAKSANAAN PERJANJIAN KERJA SAMA DALAM PENYELENGGARAAN ADMINISTRASI KEPENDUDUKAN PADA DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_154",
+    "judul": "Peraturan Walikota NOMOR 28 Tahun 2024 tentang KODE KLASIFIKASI PEMERINTAH KOTA Pekanbaru",
+    "nomor": "28",
+    "tahun": 2024,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NOMOR 28 TAHUN 2024 TENTANG KODE KLASIFIKASI PEMERINTAH KOTA PEKANBARU.pdf",
+    "tanggal_penetapan": "2024-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_155",
+    "judul": "Peraturan Walikota NOMOR 29 Tahun 2025 tentang PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH Tahun 2025",
+    "nomor": "29",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NOMOR 29 TAHUN 2025 TENTANG PERUBAHAN RENCANA KERJA PEMERINTAH DAERAH TAHUN 2025.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_156",
+    "judul": "Peraturan Walikota NOMOR 31 Tahun 2025 tentang PEDOMAN PERJALANAN DINAS yang BERSUMBER dari ANGGARAN PENDAPATAN dan BELANJA Daerah",
+    "nomor": "31",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Keuangan dan Anggaran Daerah",
+    "topik": "Pengelolaan Keuangan Daerah",
+    "subtopik": [
+      "Kebijakan Akuntansi",
+      "Kas Daerah"
+    ],
+    "file_pdf": "PERWA NOMOR 31 TAHUN 2025 TENTANG PEDOMAN PERJALANAN DINAS YANG BERSUMBER DARI ANGGARAN PENDAPATAN DAN BELANJA DAERAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_157",
+    "judul": "Peraturan Walikota NOMOR 41 Tahun 2025 tentang TATA CARA PEMUNGUTAN RETRIBUSI Daerah",
+    "nomor": "41",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Retribusi Daerah",
+    "topik": "Retribusi Daerah Lainnya",
+    "subtopik": [
+      "Tarif Jasa Umum",
+      "Tarif Jasa Usaha"
+    ],
+    "file_pdf": "PERWA NOMOR 41 TAHUN 2025 TENTANG TATA CARA PEMUNGUTAN RETRIBUSI DAERAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_158",
+    "judul": "Peraturan Walikota NOMOR 42 Tahun 2025 tentang PELARANGAN PENGGUNAAN KANTONG Plastik",
+    "nomor": "42",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Lingkungan Hidup",
+    "topik": "Pengelolaan Sampah",
+    "subtopik": [
+      "Sampah Plastik",
+      "Kebersihan Kota"
+    ],
+    "file_pdf": "PERWA NOMOR 42 TAHUN 2025 TENTANG PELARANGAN PENGGUNAAN KANTONG PLASTIK.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_159",
+    "judul": "Peraturan Walikota NOMOR 47 Tahun 2025 tentang RENCANA KERJA PERANGKAT DAERAH Tahun 2026",
+    "nomor": "47",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Kepegawaian dan Organisasi",
+    "topik": "Struktur Organisasi",
+    "subtopik": [
+      "Tugas Pokok Fungsi",
+      "Pembentukan Perangkat Daerah"
+    ],
+    "file_pdf": "PERWA NOMOR 47 TAHUN 2025 TENTANG RENCANA KERJA PERANGKAT DAERAH TAHUN 2026.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_160",
+    "judul": "Peraturan Walikota NOMOR 53 Tahun 2025 tentang TATA CARA PEMUNGUTAN PAJAK BARANG JASA Tertentu",
+    "nomor": "53",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERWA NOMOR 53 TAHUN 2025 TENTANG TATA CARA PEMUNGUTAN PAJAK BARANG JASA TERTENTU.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_161",
+    "judul": "Peraturan Walikota NOMOR 56 Tahun 2025 tentang PEDOMAN PEMILIHAN dan PENGESAHAN SERTA PENGUKUHAN KETUA RUKUN TETANGGA dan RUKUN Warga",
+    "nomor": "56",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Administrasi Pemerintahan",
+    "topik": "Administrasi Umum",
+    "subtopik": [
+      "Ketentuan Penyelenggaraan",
+      "Aturan Umum"
+    ],
+    "file_pdf": "PERWA NOMOR 56 TAHUN 2025 TENTANG PEDOMAN PEMILIHAN DAN PENGESAHAN SERTA PENGUKUHAN KETUA RUKUN TETANGGA DAN RUKUN WARGA.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_162",
+    "judul": "Peraturan Walikota NOMOR 57 Tahun 2025 tentang TATA CARA PEMUNGUTAN BEA PEROLEHAN HAK atas TANAH dan Bangunan",
+    "nomor": "57",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Bangunan Gedung dan Pertanahan",
+    "subtopik": [
+      "Persetujuan Bangunan Gedung",
+      "Hak Pengelolaan Lahan"
+    ],
+    "file_pdf": "PERWA NOMOR 57 TAHUN 2025 TENTANG TATA CARA PEMUNGUTAN BEA PEROLEHAN HAK ATAS TANAH DAN BANGUNAN.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_163",
+    "judul": "Peraturan Walikota NOMOR 58 Tahun 2025 tentang KETENTUAN UMUM dan TATA CARA PEMUNGUTAN PAJAK BUMI dan BANGUNAN PERDESAAN dan Perkotaan",
+    "nomor": "58",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Bumi dan Bangunan",
+    "subtopik": [
+      "Tarif",
+      "Ketentuan PBB"
+    ],
+    "file_pdf": "PERWA NOMOR 58 TAHUN 2025 TENTANG KETENTUAN UMUM DAN TATA CARA PEMUNGUTAN PAJAK BUMI DAN BANGUNAN PERDESAAN DAN PERKOTAAN.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_164",
+    "judul": "Peraturan Walikota NOMOR 59 Tahun 2025 tentang TATA CARA PEMUNGUTAN PAJAK AIR Tanah",
+    "nomor": "59",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Air Tanah",
+    "subtopik": [
+      "Tarif",
+      "Penggunaan Air"
+    ],
+    "file_pdf": "PERWA NOMOR 59 TAHUN 2025 TENTANG TATA CARA PEMUNGUTAN PAJAK AIR TANAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_165",
+    "judul": "Peraturan Walikota NOMOR 60 Tahun 2025 tentang TATA CARA PEMERIKSAAN PAJAK Daerah",
+    "nomor": "60",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Daerah Lainnya",
+    "subtopik": [
+      "Ketentuan Umum",
+      "Administrasi Pajak"
+    ],
+    "file_pdf": "PERWA NOMOR 60 TAHUN 2025 TENTANG TATA CARA PEMERIKSAAN PAJAK DAERAH.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_166",
+    "judul": "Peraturan Walikota NOMOR 62 Tahun 2025 tentang PENGELOLAAN DANA BANTUAN OPERASIONAL SEKOLAH DAERAH pada SATUAN Pendidikan",
+    "nomor": "62",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Pendidikan dan Kebudayaan",
+    "topik": "Penyelenggaraan Pendidikan",
+    "subtopik": [
+      "Penerimaan Siswa Baru",
+      "Bantuan Sekolah"
+    ],
+    "file_pdf": "PERWA NOMOR 62 TAHUN 2025 TENTANG PENGELOLAAN DANA BANTUAN OPERASIONAL SEKOLAH DAERAH PADA SATUAN PENDIDIKAN.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_167",
+    "judul": "Peraturan Walikota NOMOR 64 Tahun 2026 tentang TATA CARA PENYELENGGARAAN REKLAME dan PAJAK Reklame",
+    "nomor": "64",
+    "tahun": 2026,
+    "jenis": "Perwa",
+    "tema": "Pajak Daerah",
+    "topik": "Pajak Reklame",
+    "subtopik": [
+      "Tarif",
+      "Pemasangan",
+      "Perizinan"
+    ],
+    "file_pdf": "PERWA NOMOR 64 TAHUN 2026 TENTANG TATA CARA PENYELENGGARAAN REKLAME DAN PAJAK REKLAME.pdf",
+    "tanggal_penetapan": "2026-01-01",
+    "status": "Berlaku"
+  },
+  {
+    "id": "perda_168",
+    "judul": "Peraturan Walikota NOMOR 9 Tahun 2025 tentang RENCANA DETAIL TATA RUANG WILAYAH PERENCANAAN MARPOYAN DAMAI Tahun 2025-2044",
+    "nomor": "9",
+    "tahun": 2025,
+    "jenis": "Perwa",
+    "tema": "Tata Ruang dan Bangunan",
+    "topik": "Rencana Tata Ruang",
+    "subtopik": [
+      "Zonasi",
+      "Tata Guna Lahan"
+    ],
+    "file_pdf": "PERWA NOMOR 9 TAHUN 2025 TENTANG RENCANA DETAIL TATA RUANG WILAYAH PERENCANAAN MARPOYAN DAMAI TAHUN 2025-2044.pdf",
+    "tanggal_penetapan": "2025-01-01",
+    "status": "Berlaku"
+  }
+]

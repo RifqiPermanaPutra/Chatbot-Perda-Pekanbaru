@@ -1,0 +1,398 @@
+{
+  "taxonomy": [
+    {
+      "tema": "Administrasi Pemerintahan",
+      "deskripsi": "Peraturan terkait administrasi pemerintahan Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Administrasi Kependudukan",
+          "subtopik": [
+            "Layanan Kependudukan",
+            "Sipil Online"
+          ]
+        },
+        {
+          "nama": "Administrasi Umum",
+          "subtopik": [
+            "Aturan Umum",
+            "Ketentuan Penyelenggaraan"
+          ]
+        },
+        {
+          "nama": "Kerja Sama Daerah",
+          "subtopik": [
+            "Kerja Sama Antar Daerah",
+            "Sinergi Pembangunan"
+          ]
+        },
+        {
+          "nama": "Pemerintahan Digital",
+          "subtopik": [
+            "SPBE",
+            "Sistem Informasi"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Ekonomi dan BUMD",
+      "deskripsi": "Peraturan terkait ekonomi dan bumd Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Koperasi",
+          "subtopik": [
+            "Koperasi Kelurahan",
+            "Pengawas Koperasi"
+          ]
+        },
+        {
+          "nama": "Pariwisata dan Investasi",
+          "subtopik": [
+            "Kemudahan Berusaha",
+            "Pariwisata Daerah"
+          ]
+        },
+        {
+          "nama": "Pengelolaan Aset Daerah",
+          "subtopik": [
+            "Inventarisasi BMD",
+            "Sewa Barang Milik Daerah"
+          ]
+        },
+        {
+          "nama": "Perdagangan dan Pasar",
+          "subtopik": [
+            "Pasar Rakyat",
+            "Toko Swalayan"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Kepegawaian dan Organisasi",
+      "deskripsi": "Peraturan terkait kepegawaian dan organisasi Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Disiplin dan Kinerja ASN",
+          "subtopik": [
+            "Pedoman Disiplin",
+            "Penegakan Aturan"
+          ]
+        },
+        {
+          "nama": "Manajemen ASN",
+          "subtopik": [
+            "Kelas Jabatan",
+            "Pakaian Dinas",
+            "Tenaga Profesional"
+          ]
+        },
+        {
+          "nama": "Struktur Organisasi",
+          "subtopik": [
+            "Pembentukan Perangkat Daerah",
+            "Tugas Pokok Fungsi"
+          ]
+        },
+        {
+          "nama": "Tunjangan dan Kesejahteraan",
+          "subtopik": [
+            "Gaji Ketiga Belas",
+            "Tambahan Penghasilan Pegawai"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Kesehatan dan Sosial",
+      "deskripsi": "Peraturan terkait kesehatan dan sosial Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Kesehatan Masyarakat",
+          "subtopik": [
+            "Penanggulangan Penyakit",
+            "Program Imunisasi"
+          ]
+        },
+        {
+          "nama": "Kesejahteraan Sosial",
+          "subtopik": [
+            "Bantuan Sosial",
+            "Penanganan Fakir Miskin"
+          ]
+        },
+        {
+          "nama": "Layanan Kesehatan",
+          "subtopik": [
+            "Klinik Konsultasi",
+            "Puskesmas",
+            "RSD Madani"
+          ]
+        },
+        {
+          "nama": "Penanganan COVID-19",
+          "subtopik": [
+            "Pemakaman Jenazah",
+            "Perlindungan Masyarakat",
+            "Protokol Kesehatan"
+          ]
+        },
+        {
+          "nama": "Perlindungan Anak dan Perempuan",
+          "subtopik": [
+            "Kesejahteraan Anak",
+            "Kota Layak Anak"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Keuangan dan Anggaran Daerah",
+      "deskripsi": "Peraturan terkait keuangan dan anggaran daerah Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Anggaran Pendapatan Belanja Daerah",
+          "subtopik": [
+            "APBD Induk",
+            "APBD Perubahan"
+          ]
+        },
+        {
+          "nama": "Pengelolaan Keuangan Daerah",
+          "subtopik": [
+            "Kas Daerah",
+            "Kebijakan Akuntansi"
+          ]
+        },
+        {
+          "nama": "Penjabaran APBD",
+          "subtopik": [
+            "Alokasi Belanja",
+            "Rincian APBD"
+          ]
+        },
+        {
+          "nama": "Pertanggungjawaban APBD",
+          "subtopik": [
+            "Evaluasi Anggaran",
+            "Laporan Realisasi"
+          ]
+        },
+        {
+          "nama": "Uang Persediaan",
+          "subtopik": [
+            "Penggunaan UP",
+            "Pertanggungjawaban Bendahara"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Lingkungan Hidup",
+      "deskripsi": "Peraturan terkait lingkungan hidup Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Pengelolaan Air Limbah",
+          "subtopik": [
+            "Limbah Domestik",
+            "UPT Air Limbah"
+          ]
+        },
+        {
+          "nama": "Pengelolaan Lingkungan",
+          "subtopik": [
+            "AMDAL",
+            "Pengawasan Lingkungan"
+          ]
+        },
+        {
+          "nama": "Pengelolaan Sampah",
+          "subtopik": [
+            "Kebersihan Kota",
+            "Sampah Plastik"
+          ]
+        },
+        {
+          "nama": "Penyediaan Air Minum",
+          "subtopik": [
+            "PDAM Tirta Siak",
+            "Sistem Penyediaan"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Pajak Daerah",
+      "deskripsi": "Peraturan terkait pajak daerah Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Pajak Air Tanah",
+          "subtopik": [
+            "Penggunaan Air",
+            "Tarif"
+          ]
+        },
+        {
+          "nama": "Pajak Bumi dan Bangunan",
+          "subtopik": [
+            "Ketentuan PBB",
+            "Tarif"
+          ]
+        },
+        {
+          "nama": "Pajak Daerah Lainnya",
+          "subtopik": [
+            "Administrasi Pajak",
+            "Ketentuan Umum"
+          ]
+        },
+        {
+          "nama": "Pajak Reklame",
+          "subtopik": [
+            "Pemasangan",
+            "Perizinan",
+            "Tarif"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Pendidikan dan Kebudayaan",
+      "deskripsi": "Peraturan terkait pendidikan dan kebudayaan Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Beasiswa Pendidikan",
+          "subtopik": [
+            "Beasiswa Prestasi",
+            "Syarat Penerimaan"
+          ]
+        },
+        {
+          "nama": "Kurikulum Sekolah",
+          "subtopik": [
+            "Kurikulum Merdeka",
+            "Muatan Lokal"
+          ]
+        },
+        {
+          "nama": "Pendidikan Keagamaan",
+          "subtopik": [
+            "Madrasah Diniyah",
+            "Pendidikan Nonformal"
+          ]
+        },
+        {
+          "nama": "Penyelenggaraan Pendidikan",
+          "subtopik": [
+            "Bantuan Sekolah",
+            "Penerimaan Siswa Baru"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Retribusi Daerah",
+      "deskripsi": "Peraturan terkait retribusi daerah Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Retribusi Bangunan",
+          "subtopik": [
+            "PBG",
+            "Persetujuan Bangunan Gedung"
+          ]
+        },
+        {
+          "nama": "Retribusi Daerah Lainnya",
+          "subtopik": [
+            "Tarif Jasa Umum",
+            "Tarif Jasa Usaha"
+          ]
+        },
+        {
+          "nama": "Retribusi Kesehatan",
+          "subtopik": [
+            "Pelayanan Puskesmas/RS",
+            "Tarif Kesehatan"
+          ]
+        },
+        {
+          "nama": "Retribusi Parkir",
+          "subtopik": [
+            "Lokasi Parkir",
+            "Pengelolaan",
+            "Tarif Parkir"
+          ]
+        },
+        {
+          "nama": "Retribusi Persampahan",
+          "subtopik": [
+            "Pengelolaan Sampah",
+            "Tarif Retribusi"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Tata Ruang dan Bangunan",
+      "deskripsi": "Peraturan terkait tata ruang dan bangunan Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Bangunan Gedung dan Pertanahan",
+          "subtopik": [
+            "Hak Pengelolaan Lahan",
+            "Persetujuan Bangunan Gedung"
+          ]
+        },
+        {
+          "nama": "Perlindungan RTH dan Pohon",
+          "subtopik": [
+            "Pengelolaan Pohon",
+            "RTH"
+          ]
+        },
+        {
+          "nama": "Perumahan dan Pemukiman Kumuh",
+          "subtopik": [
+            "Kualitas Perumahan",
+            "Pencegahan Kumuh"
+          ]
+        },
+        {
+          "nama": "Rencana Tata Ruang",
+          "subtopik": [
+            "Tata Guna Lahan",
+            "Zonasi"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Transportasi dan Perhubungan",
+      "deskripsi": "Peraturan terkait transportasi dan perhubungan Kota Pekanbaru",
+      "topik": [
+        {
+          "nama": "Angkutan Umum",
+          "subtopik": [
+            "Angkutan Massal",
+            "Tarif Angkutan"
+          ]
+        },
+        {
+          "nama": "Lalu Lintas dan Jalan",
+          "subtopik": [
+            "Fasilitas Jalan",
+            "Ketentuan Jalan"
+          ]
+        },
+        {
+          "nama": "Perparkiran",
+          "subtopik": [
+            "Pengelolaan Parkir",
+            "Tata Cara Parkir"
+          ]
+        }
+      ]
+    }
+  ],
+  "_catatan": "Auto-generated taxonomy berdasarkan analisis dokumen perdaaktual."
+}

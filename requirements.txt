@@ -1,0 +1,47 @@
+# ============================================
+# Chatbot Perda Pekanbaru - Dependencies
+# Graph-Augmented RAG with RAGAS Evaluation
+# ============================================
+
+# --- Core Framework ---
+python-dotenv>=1.0.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-chroma>=0.2.0
+langchain-nvidia-ai-endpoints>=0.3.0
+langchain-google-genai>=1.0.0
+
+# --- Local Embeddings (default provider, sesuai ChromaDB yang dibangun) ---
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# --- Data Processing ---
+pdfplumber>=0.11.0
+PyPDF2>=3.0.0
+openpyxl>=3.1.0
+PyMuPDF>=1.24.0
+easyocr>=1.7.0
+
+# --- Vector Store ---
+chromadb>=0.5.0
+
+# --- Graph Database ---
+neo4j>=5.0.0
+
+# --- Web Interface ---
+streamlit>=1.40.0
+
+# --- Evaluation (RAGAS) ---
+# CATATAN: dependency evaluasi dipindah ke requirements-eval.txt karena ragas
+# menarik scikit-network yang butuh kompilasi C++ (MSVC) di Python 3.14.
+# Untuk menjalankan evaluasi RAGAS:  pip install -r requirements-eval.txt
+
+# --- Utilities ---
+tiktoken>=0.7.0
+tqdm>=4.66.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# --- Graph Visualization (opsional) ---
+pyvis>=0.3.2

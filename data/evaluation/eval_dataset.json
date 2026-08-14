@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Berapa tarif retribusi pelayanan persampahan untuk wajib retribusi rumah tangga?",
+    "ground_truth": "Berdasarkan Peraturan Daerah Kota Pekanbaru Nomor 2 Tahun 2022 tentang Retribusi Pelayanan Persampahan/Kebersihan, tarif retribusi pelayanan persampahan untuk rumah tangga terbagi menjadi beberapa kelas jalan, misalnya Jalan Protokol (Kelas I) sebesar Rp 10.000 per bulan, Jalan Kolektor (Kelas II) sebesar Rp 7.500 per bulan, dan Jalan Lingkungan (Kelas III) sebesar Rp 5.000 per bulan."
+  },
+  {
+    "question": "Apa saja kawasan yang ditetapkan sebagai Kawasan Tanpa Rokok (KTR) di Pekanbaru?",
+    "ground_truth": "Berdasarkan Peraturan Daerah Kota Pekanbaru Nomor 7 Tahun 2024 tentang Kawasan Tanpa Rokok (KTR), kawasan tersebut meliputi: fasilitas pelayanan kesehatan, tempat proses belajar mengajar, tempat anak bermain, tempat ibadah, angkutan umum, tempat kerja, dan tempat umum lainnya yang ditetapkan."
+  },
+  {
+    "question": "Berapa sanksi denda administratif bagi orang yang merokok di Kawasan Tanpa Rokok?",
+    "ground_truth": "Berdasarkan Peraturan Daerah Kota Pekanbaru Nomor 7 Tahun 2024 tentang Kawasan Tanpa Rokok, setiap orang yang merokok di Kawasan Tanpa Rokok (KTR) dikenakan sanksi denda administratif paling banyak Rp 50.000."
+  },
+  {
+    "question": "Apa tujuan didirikannya BUMD PT. Transportasi Pekanbaru Madani?",
+    "ground_truth": "Berdasarkan Peraturan Daerah Kota Pekanbaru Nomor 1 Tahun 2022, PT. Transportasi Pekanbaru Madani didirikan untuk menyelenggarakan pelayanan angkutan umum massal yang aman, nyaman, dan terjangkau di Pekanbaru serta memberikan kontribusi pendapatan bagi daerah."
+  },
+  {
+    "question": "Peraturan Daerah apa yang mengatur penyelenggaraan angkutan umum massal di Kota Pekanbaru?",
+    "ground_truth": "Penyelenggaraan angkutan umum massal di Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 2 Tahun 2024 tentang Penyelenggaraan Angkutan Umum Massal, yang menjadi dasar penyelenggaraan layanan angkutan umum massal yang aman, nyaman, dan terintegrasi bagi masyarakat kota."
+  },
+  {
+    "question": "Bagaimana pengaturan pengelolaan air limbah domestik di Kota Pekanbaru?",
+    "ground_truth": "Pengelolaan air limbah domestik diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 5 Tahun 2023 tentang Pengelolaan Air Limbah Domestik. Perda ini mengatur penyelenggaraan sistem pengelolaan air limbah domestik untuk melindungi kualitas air dan kesehatan masyarakat serta menjaga kelestarian lingkungan hidup."
+  },
+  {
+    "question": "Apa yang dimaksud dengan Perda tentang Fasilitasi Pencegahan dan Pemberantasan Narkotika di Pekanbaru?",
+    "ground_truth": "Peraturan Daerah Kota Pekanbaru Nomor 10 Tahun 2021 mengatur Fasilitasi Pencegahan, Pemberantasan Penyalahgunaan dan Peredaran Gelap Narkotika. Perda ini menjadi dasar bagi Pemerintah Kota dalam memfasilitasi upaya pencegahan, pemberantasan, serta rehabilitasi terkait penyalahgunaan narkotika di wilayah Kota Pekanbaru."
+  },
+  {
+    "question": "Perlindungan perempuan dan anak di Kota Pekanbaru diatur dalam peraturan apa?",
+    "ground_truth": "Perlindungan perempuan dan anak di Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 2 Tahun 2023 tentang Perlindungan Perempuan dan Anak, yang mengatur upaya perlindungan, pencegahan kekerasan, serta pemenuhan hak-hak perempuan dan anak."
+  },
+  {
+    "question": "Bagaimana Pemerintah Kota Pekanbaru menyelenggarakan kesejahteraan sosial?",
+    "ground_truth": "Penyelenggaraan kesejahteraan sosial diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 3 Tahun 2023 tentang Penyelenggaraan Kesejahteraan Sosial. Perda ini mengatur upaya rehabilitasi sosial, jaminan sosial, pemberdayaan sosial, dan perlindungan sosial bagi warga yang membutuhkan."
+  },
+  {
+    "question": "Peraturan apa yang mengatur penyelenggaraan administrasi kependudukan di Pekanbaru?",
+    "ground_truth": "Penyelenggaraan administrasi kependudukan diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 4 Tahun 2023 tentang Penyelenggaraan Administrasi Kependudukan, yang mengatur pendaftaran penduduk, pencatatan sipil, dan pengelolaan data kependudukan."
+  },
+  {
+    "question": "Apa dasar hukum pengelolaan keuangan daerah Kota Pekanbaru?",
+    "ground_truth": "Pengelolaan keuangan daerah Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 1 Tahun 2023 tentang Pengelolaan Keuangan Daerah, yang mengatur perencanaan, penganggaran, pelaksanaan, penatausahaan, pelaporan, dan pertanggungjawaban keuangan daerah."
+  },
+  {
+    "question": "Pajak daerah dan retribusi daerah di Kota Pekanbaru diatur dalam Perda apa?",
+    "ground_truth": "Pajak daerah dan retribusi daerah di Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 1 Tahun 2024 tentang Pajak Daerah dan Retribusi Daerah (PDRD), yang menjadi dasar pemungutan berbagai jenis pajak dan retribusi daerah."
+  },
+  {
+    "question": "Apa isi Perda tentang Rencana Pembangunan Jangka Panjang Daerah Kota Pekanbaru?",
+    "ground_truth": "Peraturan Daerah Kota Pekanbaru Nomor 1 Tahun 2025 mengatur Rencana Pembangunan Jangka Panjang Daerah (RPJPD) Tahun 2025-2045, yang memuat visi, misi, arah, dan sasaran pembangunan jangka panjang Kota Pekanbaru selama 20 tahun."
+  },
+  {
+    "question": "Bagaimana pengaturan Rencana Tata Ruang Wilayah Kota Pekanbaru?",
+    "ground_truth": "Rencana Tata Ruang Wilayah (RTRW) diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 7 Tahun 2020 tentang Rencana Tata Ruang Wilayah Kota Pekanbaru Tahun 2020-2040, yang mengatur rencana struktur ruang, pola ruang, dan arahan pemanfaatan ruang wilayah kota."
+  },
+  {
+    "question": "Perda apa yang mengatur pendidikan diniyah nonformal di Kota Pekanbaru?",
+    "ground_truth": "Pendidikan diniyah nonformal diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 2 Tahun 2021 tentang Pendidikan Diniyah Nonformal, yang mengatur penyelenggaraan pendidikan keagamaan Islam nonformal bagi peserta didik di Kota Pekanbaru."
+  },
+  {
+    "question": "Bagaimana Kota Pekanbaru mengatur inovasi daerah?",
+    "ground_truth": "Inovasi daerah diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 3 Tahun 2021 tentang Inovasi Daerah, yang menjadi dasar pengembangan dan penerapan inovasi dalam penyelenggaraan pemerintahan daerah untuk meningkatkan pelayanan publik."
+  },
+  {
+    "question": "Peraturan apa yang menjadi dasar penyelenggaraan penanggulangan bencana di Pekanbaru?",
+    "ground_truth": "Penyelenggaraan penanggulangan bencana diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 4 Tahun 2021 tentang Penyelenggaraan Penanggulangan Bencana Daerah, yang mengatur upaya prabencana, tanggap darurat, dan pascabencana di wilayah kota."
+  },
+  {
+    "question": "Bagaimana pengelolaan sampah diatur di Kota Pekanbaru?",
+    "ground_truth": "Pengelolaan sampah diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 8 Tahun 2014 tentang Pengelolaan Sampah, yang mengatur pengurangan dan penanganan sampah mulai dari sumber hingga pemrosesan akhir serta kewajiban masyarakat dalam pengelolaan sampah."
+  },
+  {
+    "question": "Perda apa yang mengatur bangunan gedung di Kota Pekanbaru?",
+    "ground_truth": "Bangunan gedung di Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 2 Tahun 2014 tentang Bangunan Gedung, yang mengatur persyaratan administratif dan teknis bangunan gedung, penyelenggaraan, serta perizinannya."
+  },
+  {
+    "question": "Bagaimana pengelolaan pasar rakyat, pusat perbelanjaan, dan toko swalayan diatur?",
+    "ground_truth": "Pengelolaan pasar rakyat, pusat perbelanjaan, dan toko swalayan diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 9 Tahun 2014, yang mengatur penataan, pembinaan, dan pengelolaan pasar rakyat serta penyelenggaraan pusat perbelanjaan dan toko swalayan."
+  },
+  {
+    "question": "Perda apa yang mengubah badan hukum BPR Pekanbaru menjadi Perseroan Daerah?",
+    "ground_truth": "Perubahan badan hukum Bank Perkreditan Rakyat Pekanbaru menjadi Perseroan Daerah BPR Pekanbaru Madani diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 9 Tahun 2021."
+  },
+  {
+    "question": "Peraturan apa yang mengatur Perusahaan Umum Daerah Air Minum Tirta Siak?",
+    "ground_truth": "Perusahaan Umum Daerah Air Minum Tirta Siak diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 8 Tahun 2021 tentang Perusahaan Umum Daerah Air Minum Tirta Siak, yang menjadi dasar hukum penyelenggaraan pelayanan air minum daerah oleh Perumda tersebut."
+  },
+  {
+    "question": "Bagaimana Kota Pekanbaru mengatur perlindungan masyarakat dari dampak COVID-19?",
+    "ground_truth": "Perlindungan masyarakat dari penyebaran dan dampak Corona Virus Disease 2019 (COVID-19) diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 5 Tahun 2021, yang kemudian diubah dengan Peraturan Daerah Nomor 7 Tahun 2021. Perda ini mengatur upaya penanggulangan, perlindungan kesehatan, sosial, dan ekonomi masyarakat akibat pandemi."
+  },
+  {
+    "question": "Perda apa yang mengatur retribusi pelayanan kesehatan di Kota Pekanbaru?",
+    "ground_truth": "Retribusi pelayanan kesehatan di Kota Pekanbaru diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 6 Tahun 2021 tentang Retribusi Pelayanan Kesehatan, yang mengatur pengenaan retribusi atas pelayanan kesehatan yang disediakan pemerintah daerah."
+  },
+  {
+    "question": "Apa dasar pengaturan Rencana Induk Pembangunan Kepariwisataan Daerah Kota Pekanbaru?",
+    "ground_truth": "Rencana Induk Pembangunan Kepariwisataan Daerah diatur dalam Peraturan Daerah Kota Pekanbaru Nomor 1 Tahun 2021 tentang Rencana Induk Pembangunan Kepariwisataan Daerah, yang memuat arah dan strategi pengembangan destinasi, industri, pemasaran, dan kelembagaan pariwisata daerah."
+  }
+]

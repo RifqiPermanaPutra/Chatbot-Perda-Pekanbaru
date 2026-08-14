@@ -1,0 +1,19 @@
+# ============================================
+# Dependency EVALUASI (opsional) - RAGAS
+# ============================================
+# Hanya diperlukan untuk menjalankan evaluasi RAGAS (src/evaluation/).
+# Tidak diperlukan untuk menjalankan aplikasi chatbot.
+#
+# Install:  pip install -r requirements-eval.txt
+#
+# PERINGATAN (Python 3.14 / Windows): ragas menarik `scikit-network` yang
+# belum menyediakan wheel untuk cp314, sehingga dikompilasi dari sumber dan
+# MEMBUTUHKAN "Microsoft C++ Build Tools" (MSVC 14.0+):
+#   https://visualstudio.microsoft.com/visual-cpp-build-tools/
+# Alternatif: jalankan evaluasi di Python 3.11/3.12 yang punya wheel siap pakai.
+
+# scikit-network dipin ke 0.12.1 (wheel pure-python py2.py3) supaya pip TIDAK
+# mengompilasi versi terbaru yang butuh MSVC C++ di Python 3.14.
+scikit-network==0.12.1
+ragas>=0.2.0
+datasets>=3.0.0

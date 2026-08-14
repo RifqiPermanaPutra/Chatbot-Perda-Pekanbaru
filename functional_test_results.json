@@ -1,0 +1,86 @@
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+\u274c Gagal terhubung ke Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+   Pastikan server Neo4j lokal Anda sedang berjalan.
+[
+  {
+    "query": "Bagaimana pajak dan retribusi diatur?",
+    "stage1_count": 8,
+    "stage1_sample": [
+      "PERDA-1-2024",
+      "PERDA-2-2022",
+      "PERDA-6-2021"
+    ],
+    "stage2_count": 5,
+    "top_score": 0.731,
+    "top_perda": "PERWA-7-2024",
+    "top_judul": "TENTANG NOMOR POKOK WAJIB PAJAK DAERAH"
+  },
+  {
+    "query": "Apa aturan kawasan tanpa rokok di Pekanbaru?",
+    "stage1_count": 4,
+    "stage1_sample": [
+      "PERDA-7-2024",
+      "PERWA-34-2023",
+      "PERWA-44-2022"
+    ],
+    "stage2_count": 5,
+    "top_score": 0.6978,
+    "top_perda": "PERDA-7-2024",
+    "top_judul": "KAWASAN TANPA ROKOK"
+  },
+  {
+    "query": "Berapa tarif retribusi sampah rumah tangga?",
+    "stage1_count": 8,
+    "stage1_sample": [
+      "PERDA-2-2022",
+      "PERDA-6-2021",
+      "PERWA-02-2025"
+    ],
+    "stage2_count": 5,
+    "top_score": 0.6291,
+    "top_perda": "PERDA-8-2014",
+    "top_judul": "PENGELOLAAN SAMPAH"
+  },
+  {
+    "query": "Bagaimana pengelolaan air limbah domestik?",
+    "stage1_count": 8,
+    "stage1_sample": [
+      "PERDA-5-2023",
+      "PERWA-33-2024",
+      "PERWA-43-2023"
+    ],
+    "stage2_count": 5,
+    "top_score": 0.7931,
+    "top_perda": "PERDA-5-2023",
+    "top_judul": "PENGELOLAAN AIR LIMBAH DOMESTIK"
+  }
+]

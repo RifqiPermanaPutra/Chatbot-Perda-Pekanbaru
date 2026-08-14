@@ -1,0 +1,62 @@
+# ============================================
+# .gitignore - Chatbot Perda Pekanbaru
+# ============================================
+
+# Environment variables (JANGAN commit!)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# ChromaDB storage
+chroma_db/
+chroma_db_backup*/
+
+# Raw PDF data (terlalu besar untuk Git)
+*.pdf
+data/raw/Data/
+data/db/
+data/raw/**/backup_*/
+
+# Processed data (bisa di-generate ulang)
+data/processed/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Neo4j local data
+neo4j_data/
